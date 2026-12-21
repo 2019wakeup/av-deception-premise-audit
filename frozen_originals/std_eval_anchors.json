@@ -1,0 +1,478 @@
+{
+  "Metadata Baseline (dur/bytes/codec/fps)": {
+    "source": "Anchor",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5306,
+    "Cross-Subject AUC SD (5-fold)": 0.0239,
+    "Cross-Subject AUC 95% CI": [
+      0.5144,
+      0.5471
+    ],
+    "Within-Subject AUC": 0.5618,
+    "Within-Subject AUC 95% CI": [
+      0.5404,
+      0.5828
+    ],
+    "ACC": 0.5572,
+    "ACC SD (5-fold)": 0.0148,
+    "Macro-F1": 0.5016,
+    "Macro-F1 SD (5-fold)": 0.0167,
+    "Question-Stratified AUC": 0.5303,
+    "Question-Stratified AUC SD (5-fold)": 0.0256,
+    "High-Load Within-Subject AUC": 0.5961,
+    "Low-Load Within-Subject AUC": 0.5473,
+    "High-Load Cross-Subject AUC": 0.5533,
+    "Low-Load Cross-Subject AUC": 0.5166
+  },
+  "Human Interviewer (1-5 rating)": {
+    "source": "Anchor",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5411,
+    "Cross-Subject AUC SD (5-fold)": 0.027,
+    "Cross-Subject AUC 95% CI": [
+      0.5226,
+      0.5601
+    ],
+    "Within-Subject AUC": 0.5392,
+    "Within-Subject AUC 95% CI": [
+      0.5201,
+      0.5588
+    ],
+    "ACC": 0.5477,
+    "ACC SD (5-fold)": 0.0199,
+    "Macro-F1": 0.5359,
+    "Macro-F1 SD (5-fold)": 0.0195,
+    "Question-Stratified AUC": 0.5411,
+    "Question-Stratified AUC SD (5-fold)": 0.0285,
+    "High-Load Within-Subject AUC": 0.5644,
+    "Low-Load Within-Subject AUC": 0.5268,
+    "High-Load Cross-Subject AUC": 0.5634,
+    "Low-Load Cross-Subject AUC": 0.5266,
+    "Delta Cross-Subject AUC | Metadata": 0.0186,
+    "Delta Cross-Subject AUC | Metadata p": 0.045,
+    "Delta Within-Subject AUC | Metadata": 0.0014,
+    "Delta Within-Subject AUC | Metadata p": 0.4366
+  },
+  "baichuan13B-base (raw, Ridge)": {
+    "source": "Tier 1A Text",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5955,
+    "Cross-Subject AUC SD (5-fold)": 0.0163,
+    "Cross-Subject AUC 95% CI": [
+      0.576,
+      0.6162
+    ],
+    "Within-Subject AUC": 0.6067,
+    "Within-Subject AUC 95% CI": [
+      0.5852,
+      0.627
+    ],
+    "ACC": 0.5676,
+    "ACC SD (5-fold)": 0.0095,
+    "Macro-F1": 0.5626,
+    "Macro-F1 SD (5-fold)": 0.0111,
+    "Question-Stratified AUC": 0.6048,
+    "Question-Stratified AUC SD (5-fold)": 0.0176,
+    "High-Load Within-Subject AUC": 0.5864,
+    "Low-Load Within-Subject AUC": 0.6129,
+    "High-Load Cross-Subject AUC": 0.5689,
+    "Low-Load Cross-Subject AUC": 0.6087,
+    "Delta Cross-Subject AUC | Metadata": 0.0648,
+    "Delta Cross-Subject AUC | Metadata p": 0.001,
+    "Delta Within-Subject AUC | Metadata": 0.0449,
+    "Delta Within-Subject AUC | Metadata p": 0.001
+  },
+  "baichuan13B-base (Q1-Q3 B1, Ridge)": {
+    "source": "Tier 1A Text",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5979,
+    "Cross-Subject AUC SD (5-fold)": 0.0214,
+    "Cross-Subject AUC 95% CI": [
+      0.5788,
+      0.617
+    ],
+    "Within-Subject AUC": 0.6082,
+    "Within-Subject AUC 95% CI": [
+      0.5885,
+      0.6297
+    ],
+    "ACC": 0.5778,
+    "ACC SD (5-fold)": 0.0189,
+    "Macro-F1": 0.568,
+    "Macro-F1 SD (5-fold)": 0.0159,
+    "Question-Stratified AUC": 0.6028,
+    "Question-Stratified AUC SD (5-fold)": 0.0227,
+    "High-Load Within-Subject AUC": 0.5866,
+    "Low-Load Within-Subject AUC": 0.6139,
+    "High-Load Cross-Subject AUC": 0.5791,
+    "Low-Load Cross-Subject AUC": 0.6076,
+    "Delta Cross-Subject AUC | Metadata": 0.067,
+    "Delta Cross-Subject AUC | Metadata p": 0.001,
+    "Delta Within-Subject AUC | Metadata": 0.0457,
+    "Delta Within-Subject AUC | Metadata p": 0.001
+  },
+  "chatglm2-6B (Q1-Q3 B1, Ridge)": {
+    "source": "Tier 1A Text",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5953,
+    "Cross-Subject AUC SD (5-fold)": 0.0226,
+    "Cross-Subject AUC 95% CI": [
+      0.5773,
+      0.6155
+    ],
+    "Within-Subject AUC": 0.6076,
+    "Within-Subject AUC 95% CI": [
+      0.5859,
+      0.6305
+    ],
+    "ACC": 0.5964,
+    "ACC SD (5-fold)": 0.018,
+    "Macro-F1": 0.5741,
+    "Macro-F1 SD (5-fold)": 0.0219,
+    "Question-Stratified AUC": 0.5977,
+    "Question-Stratified AUC SD (5-fold)": 0.0197,
+    "High-Load Within-Subject AUC": 0.5831,
+    "Low-Load Within-Subject AUC": 0.6195,
+    "High-Load Cross-Subject AUC": 0.574,
+    "Low-Load Cross-Subject AUC": 0.6057,
+    "Delta Cross-Subject AUC | Metadata": 0.0643,
+    "Delta Cross-Subject AUC | Metadata p": 0.001,
+    "Delta Within-Subject AUC | Metadata": 0.0455,
+    "Delta Within-Subject AUC | Metadata p": 0.001
+  },
+  "chinese-hubert-large (raw, Ridge)": {
+    "source": "Tier 1A Audio",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5661,
+    "Cross-Subject AUC SD (5-fold)": 0.0231,
+    "Cross-Subject AUC 95% CI": [
+      0.5465,
+      0.5879
+    ],
+    "Within-Subject AUC": 0.588,
+    "Within-Subject AUC 95% CI": [
+      0.5624,
+      0.6124
+    ],
+    "ACC": 0.559,
+    "ACC SD (5-fold)": 0.0247,
+    "Macro-F1": 0.5474,
+    "Macro-F1 SD (5-fold)": 0.0256,
+    "Question-Stratified AUC": 0.5688,
+    "Question-Stratified AUC SD (5-fold)": 0.025,
+    "High-Load Within-Subject AUC": 0.5746,
+    "Low-Load Within-Subject AUC": 0.5976,
+    "High-Load Cross-Subject AUC": 0.5389,
+    "Low-Load Cross-Subject AUC": 0.5806,
+    "Delta Cross-Subject AUC | Metadata": 0.0338,
+    "Delta Cross-Subject AUC | Metadata p": 0.002,
+    "Delta Within-Subject AUC | Metadata": 0.0264,
+    "Delta Within-Subject AUC | Metadata p": 0.026
+  },
+  "chinese-hubert-large (Q1-Q3 B1, Ridge)": {
+    "source": "Tier 1A Audio",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5764,
+    "Cross-Subject AUC SD (5-fold)": 0.0196,
+    "Cross-Subject AUC 95% CI": [
+      0.5557,
+      0.6
+    ],
+    "Within-Subject AUC": 0.5933,
+    "Within-Subject AUC 95% CI": [
+      0.5669,
+      0.6182
+    ],
+    "ACC": 0.5538,
+    "ACC SD (5-fold)": 0.0294,
+    "Macro-F1": 0.5405,
+    "Macro-F1 SD (5-fold)": 0.0232,
+    "Question-Stratified AUC": 0.5777,
+    "Question-Stratified AUC SD (5-fold)": 0.0191,
+    "High-Load Within-Subject AUC": 0.5658,
+    "Low-Load Within-Subject AUC": 0.6096,
+    "High-Load Cross-Subject AUC": 0.5576,
+    "Low-Load Cross-Subject AUC": 0.5865,
+    "Delta Cross-Subject AUC | Metadata": 0.0446,
+    "Delta Cross-Subject AUC | Metadata p": 0.001,
+    "Delta Within-Subject AUC | Metadata": 0.032,
+    "Delta Within-Subject AUC | Metadata p": 0.011
+  },
+  "V_low Kinematics (raw, Ridge)": {
+    "source": "Tier 1A Visual",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5186,
+    "Cross-Subject AUC SD (5-fold)": 0.0147,
+    "Cross-Subject AUC 95% CI": [
+      0.5028,
+      0.5354
+    ],
+    "Within-Subject AUC": 0.5273,
+    "Within-Subject AUC 95% CI": [
+      0.506,
+      0.55
+    ],
+    "ACC": 0.505,
+    "ACC SD (5-fold)": 0.0257,
+    "Macro-F1": 0.5045,
+    "Macro-F1 SD (5-fold)": 0.0255,
+    "Question-Stratified AUC": 0.5167,
+    "Question-Stratified AUC SD (5-fold)": 0.0112,
+    "High-Load Within-Subject AUC": 0.4996,
+    "Low-Load Within-Subject AUC": 0.5359,
+    "High-Load Cross-Subject AUC": 0.5202,
+    "Low-Load Cross-Subject AUC": 0.5169,
+    "Delta Cross-Subject AUC | Metadata": -0.0064,
+    "Delta Cross-Subject AUC | Metadata p": 0.7622,
+    "Delta Within-Subject AUC | Metadata": -0.0266,
+    "Delta Within-Subject AUC | Metadata p": 0.964
+  },
+  "Au_hubert-large (Neural Enc)": {
+    "source": "Tier 1B Neural",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5699,
+    "Cross-Subject AUC SD (5-fold)": 0.0175,
+    "Cross-Subject AUC 95% CI": [
+      0.5501,
+      0.5902
+    ],
+    "Within-Subject AUC": 0.5815,
+    "Within-Subject AUC 95% CI": [
+      0.5596,
+      0.6024
+    ],
+    "ACC": 0.5642,
+    "ACC SD (5-fold)": 0.0134,
+    "Macro-F1": 0.555,
+    "Macro-F1 SD (5-fold)": 0.017,
+    "Question-Stratified AUC": 0.5722,
+    "Question-Stratified AUC SD (5-fold)": 0.0172,
+    "High-Load Within-Subject AUC": 0.5583,
+    "Low-Load Within-Subject AUC": 0.5978,
+    "High-Load Cross-Subject AUC": 0.5433,
+    "Low-Load Cross-Subject AUC": 0.584,
+    "Delta Cross-Subject AUC | Metadata": 0.0388,
+    "Delta Cross-Subject AUC | Metadata p": 0.001,
+    "Delta Within-Subject AUC | Metadata": 0.0178,
+    "Delta Within-Subject AUC | Metadata p": 0.0699
+  },
+  "UniAdd (Au + V_low)": {
+    "source": "Tier 1B Add",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5585,
+    "Cross-Subject AUC SD (5-fold)": 0.0179,
+    "Cross-Subject AUC 95% CI": [
+      0.5403,
+      0.5782
+    ],
+    "Within-Subject AUC": 0.5692,
+    "Within-Subject AUC 95% CI": [
+      0.5472,
+      0.5913
+    ],
+    "ACC": 0.5609,
+    "ACC SD (5-fold)": 0.0211,
+    "Macro-F1": 0.5488,
+    "Macro-F1 SD (5-fold)": 0.0098,
+    "Question-Stratified AUC": 0.562,
+    "Question-Stratified AUC SD (5-fold)": 0.0172,
+    "High-Load Within-Subject AUC": 0.5471,
+    "Low-Load Within-Subject AUC": 0.5843,
+    "High-Load Cross-Subject AUC": 0.5367,
+    "Low-Load Cross-Subject AUC": 0.5696,
+    "Delta Cross-Subject AUC | Metadata": 0.0286,
+    "Delta Cross-Subject AUC | Metadata p": 0.007,
+    "Delta Within-Subject AUC | Metadata": 0.0081,
+    "Delta Within-Subject AUC | Metadata p": 0.2657
+  },
+  "UniAdd (Au + Text + V_low)": {
+    "source": "Tier 1B Add",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5919,
+    "Cross-Subject AUC SD (5-fold)": 0.0144,
+    "Cross-Subject AUC 95% CI": [
+      0.572,
+      0.6126
+    ],
+    "Within-Subject AUC": 0.6033,
+    "Within-Subject AUC 95% CI": [
+      0.5798,
+      0.6254
+    ],
+    "ACC": 0.5926,
+    "ACC SD (5-fold)": 0.0083,
+    "Macro-F1": 0.5791,
+    "Macro-F1 SD (5-fold)": 0.0114,
+    "Question-Stratified AUC": 0.5992,
+    "Question-Stratified AUC SD (5-fold)": 0.016,
+    "High-Load Within-Subject AUC": 0.5722,
+    "Low-Load Within-Subject AUC": 0.6198,
+    "High-Load Cross-Subject AUC": 0.5645,
+    "Low-Load Cross-Subject AUC": 0.6055,
+    "Delta Cross-Subject AUC | Metadata": 0.0616,
+    "Delta Cross-Subject AUC | Metadata p": 0.001,
+    "Delta Within-Subject AUC | Metadata": 0.0414,
+    "Delta Within-Subject AUC | Metadata p": 0.001
+  },
+  "MB_Light (Au + V_low)": {
+    "source": "Tier 3 Multimodal",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5677,
+    "Cross-Subject AUC SD (5-fold)": 0.0237,
+    "Cross-Subject AUC 95% CI": [
+      0.5473,
+      0.5878
+    ],
+    "Within-Subject AUC": 0.5806,
+    "Within-Subject AUC 95% CI": [
+      0.5574,
+      0.6037
+    ],
+    "ACC": 0.5644,
+    "ACC SD (5-fold)": 0.0272,
+    "Macro-F1": 0.5339,
+    "Macro-F1 SD (5-fold)": 0.0064,
+    "Question-Stratified AUC": 0.5659,
+    "Question-Stratified AUC SD (5-fold)": 0.0232,
+    "High-Load Within-Subject AUC": 0.5676,
+    "Low-Load Within-Subject AUC": 0.5923,
+    "High-Load Cross-Subject AUC": 0.5449,
+    "Low-Load Cross-Subject AUC": 0.58,
+    "Delta Cross-Subject AUC | Metadata": 0.0372,
+    "Delta Cross-Subject AUC | Metadata p": 0.001,
+    "Delta Within-Subject AUC | Metadata": 0.02,
+    "Delta Within-Subject AUC | Metadata p": 0.046
+  },
+  "MB_Mixer (Au + V_low)": {
+    "source": "Tier 3 Multimodal",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5595,
+    "Cross-Subject AUC SD (5-fold)": 0.0252,
+    "Cross-Subject AUC 95% CI": [
+      0.5409,
+      0.5796
+    ],
+    "Within-Subject AUC": 0.5765,
+    "Within-Subject AUC 95% CI": [
+      0.5515,
+      0.5995
+    ],
+    "ACC": 0.5449,
+    "ACC SD (5-fold)": 0.0393,
+    "Macro-F1": 0.5067,
+    "Macro-F1 SD (5-fold)": 0.0225,
+    "Question-Stratified AUC": 0.5586,
+    "Question-Stratified AUC SD (5-fold)": 0.0261,
+    "High-Load Within-Subject AUC": 0.5631,
+    "Low-Load Within-Subject AUC": 0.5863,
+    "High-Load Cross-Subject AUC": 0.5364,
+    "Low-Load Cross-Subject AUC": 0.5721,
+    "Delta Cross-Subject AUC | Metadata": 0.0286,
+    "Delta Cross-Subject AUC | Metadata p": 0.002,
+    "Delta Within-Subject AUC | Metadata": 0.0132,
+    "Delta Within-Subject AUC | Metadata p": 0.1419
+  },
+  "MC_InfoReg* (Au + V_low)": {
+    "source": "Tier 3 Multimodal",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5683,
+    "Cross-Subject AUC SD (5-fold)": 0.0239,
+    "Cross-Subject AUC 95% CI": [
+      0.549,
+      0.5889
+    ],
+    "Within-Subject AUC": 0.5869,
+    "Within-Subject AUC 95% CI": [
+      0.5638,
+      0.6093
+    ],
+    "ACC": 0.5597,
+    "ACC SD (5-fold)": 0.0296,
+    "Macro-F1": 0.5349,
+    "Macro-F1 SD (5-fold)": 0.012,
+    "Question-Stratified AUC": 0.5683,
+    "Question-Stratified AUC SD (5-fold)": 0.0242,
+    "High-Load Within-Subject AUC": 0.5734,
+    "Low-Load Within-Subject AUC": 0.5997,
+    "High-Load Cross-Subject AUC": 0.5462,
+    "Low-Load Cross-Subject AUC": 0.5806,
+    "Delta Cross-Subject AUC | Metadata": 0.0375,
+    "Delta Cross-Subject AUC | Metadata p": 0.001,
+    "Delta Within-Subject AUC | Metadata": 0.0234,
+    "Delta Within-Subject AUC | Metadata p": 0.027
+  },
+  "MD_SCLN_only (Au + V_low)": {
+    "source": "Tier 3 Multimodal",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5685,
+    "Cross-Subject AUC SD (5-fold)": 0.0195,
+    "Cross-Subject AUC 95% CI": [
+      0.5506,
+      0.5882
+    ],
+    "Within-Subject AUC": 0.5894,
+    "Within-Subject AUC 95% CI": [
+      0.5658,
+      0.6121
+    ],
+    "ACC": 0.5518,
+    "ACC SD (5-fold)": 0.0197,
+    "Macro-F1": 0.5347,
+    "Macro-F1 SD (5-fold)": 0.0276,
+    "Question-Stratified AUC": 0.5698,
+    "Question-Stratified AUC SD (5-fold)": 0.02,
+    "High-Load Within-Subject AUC": 0.5766,
+    "Low-Load Within-Subject AUC": 0.6004,
+    "High-Load Cross-Subject AUC": 0.544,
+    "Low-Load Cross-Subject AUC": 0.582,
+    "Delta Cross-Subject AUC | Metadata": 0.0375,
+    "Delta Cross-Subject AUC | Metadata p": 0.002,
+    "Delta Within-Subject AUC | Metadata": 0.0266,
+    "Delta Within-Subject AUC | Metadata p": 0.023
+  },
+  "MD_FBAM_SCLN (Au + V_low)": {
+    "source": "Tier 3 Multimodal",
+    "n_clips": 3423,
+    "n_subjects": 163,
+    "Cross-Subject AUC": 0.5587,
+    "Cross-Subject AUC SD (5-fold)": 0.0248,
+    "Cross-Subject AUC 95% CI": [
+      0.5403,
+      0.5796
+    ],
+    "Within-Subject AUC": 0.5776,
+    "Within-Subject AUC 95% CI": [
+      0.5541,
+      0.6011
+    ],
+    "ACC": 0.5473,
+    "ACC SD (5-fold)": 0.0146,
+    "Macro-F1": 0.5272,
+    "Macro-F1 SD (5-fold)": 0.0214,
+    "Question-Stratified AUC": 0.5594,
+    "Question-Stratified AUC SD (5-fold)": 0.0235,
+    "High-Load Within-Subject AUC": 0.569,
+    "Low-Load Within-Subject AUC": 0.5829,
+    "High-Load Cross-Subject AUC": 0.5398,
+    "Low-Load Cross-Subject AUC": 0.5684,
+    "Delta Cross-Subject AUC | Metadata": 0.0276,
+    "Delta Cross-Subject AUC | Metadata p": 0.006,
+    "Delta Within-Subject AUC | Metadata": 0.0129,
+    "Delta Within-Subject AUC | Metadata p": 0.1558
+  }
+}

@@ -1,0 +1,2102 @@
+{
+  "protocol": "PREREG-MAINLINE-A-v1.0",
+  "compliance": {
+    "split": "dev_only",
+    "n_subjects": 163,
+    "n_main": 3423,
+    "n_warm": 489,
+    "lockbox_touched": false,
+    "frozen_phase2_modified": false
+  },
+  "elapsed_s": 4422.4,
+  "caladd_weights": {
+    "B1": [
+      0.3156765021878089,
+      0.09622244675851788
+    ],
+    "B1_SR": [
+      0.3430260147256897,
+      0.09510616853698589
+    ],
+    "V_Plus_Phys": [
+      0.094375561818524,
+      0.16661450342379086
+    ],
+    "AV_A0": [
+      0.2901168403060196,
+      0.07601181367149308,
+      0.09301194145262506
+    ],
+    "AV_A0SR": [
+      0.32032364019014975,
+      0.07960492977516563,
+      0.07344883575771119
+    ],
+    "AV_A0SR_Vonly": [
+      0.33934572932183066,
+      0.10071294345104678
+    ]
+  },
+  "L1_directional": {
+    "rows": [
+      {
+        "id": "F1-01",
+        "desc": "-log(L10_low/L10_high) [Voiced]",
+        "pred_dir": "+",
+        "in_f1": true,
+        "align_off": {
+          "n_subj": 163,
+          "sign_match_frac": 0.6442,
+          "sign_ci95": [
+            0.5706,
+            0.7178
+          ],
+          "p_sign_one": 0.00014,
+          "p_wilcoxon_one": 6e-05,
+          "ws_auc_signed": 0.5571,
+          "ws_ci95": [
+            0.5354,
+            0.5798
+          ]
+        },
+        "ebfbam_aligned": {
+          "n_subj": 163,
+          "sign_match_frac": 0.6442,
+          "sign_ci95": [
+            0.5706,
+            0.7117
+          ],
+          "p_sign_one": 0.00014,
+          "p_wilcoxon_one": 6e-05,
+          "ws_auc_signed": 0.5571,
+          "ws_ci95": [
+            0.5342,
+            0.5786
+          ]
+        },
+        "cs_auc_off": 0.5228,
+        "cs_auc_aligned": 0.5148,
+        "delta_meta": -0.0127,
+        "delta_meta_p": 0.9561,
+        "lo_load": {
+          "ws_signed": 0.5685,
+          "sign_frac": 0.6815,
+          "p_sign": 0.0
+        },
+        "hi_load": {
+          "ws_signed": 0.5406,
+          "sign_frac": 0.5556,
+          "p_sign": 0.10558
+        },
+        "bh_q_sign": 0.00087,
+        "l1_sig": true
+      },
+      {
+        "id": "F1-02",
+        "desc": "amp_ratio(G1_art, G3_pose, B2, Voiced)",
+        "pred_dir": "+",
+        "in_f1": true,
+        "align_off": {
+          "n_subj": 163,
+          "sign_match_frac": 0.638,
+          "sign_ci95": [
+            0.5644,
+            0.7117
+          ],
+          "p_sign_one": 0.00026,
+          "p_wilcoxon_one": 0.00012,
+          "ws_auc_signed": 0.536,
+          "ws_ci95": [
+            0.5149,
+            0.5584
+          ]
+        },
+        "ebfbam_aligned": {
+          "n_subj": 163,
+          "sign_match_frac": 0.638,
+          "sign_ci95": [
+            0.5644,
+            0.7117
+          ],
+          "p_sign_one": 0.00026,
+          "p_wilcoxon_one": 0.00012,
+          "ws_auc_signed": 0.536,
+          "ws_ci95": [
+            0.5141,
+            0.5574
+          ]
+        },
+        "cs_auc_off": 0.5268,
+        "cs_auc_aligned": 0.5313,
+        "delta_meta": 0.004,
+        "delta_meta_p": 0.4112,
+        "lo_load": {
+          "ws_signed": 0.5407,
+          "sign_frac": 0.6178,
+          "p_sign": 0.00196
+        },
+        "hi_load": {
+          "ws_signed": 0.5301,
+          "sign_frac": 0.6181,
+          "p_sign": 0.00288
+        },
+        "bh_q_sign": 0.00087,
+        "l1_sig": true
+      },
+      {
+        "id": "F1-03",
+        "desc": "amp_ratio(G1_art, G3_pose, B3, All)",
+        "pred_dir": "+",
+        "in_f1": true,
+        "align_off": {
+          "n_subj": 163,
+          "sign_match_frac": 0.6319,
+          "sign_ci95": [
+            0.5583,
+            0.7055
+          ],
+          "p_sign_one": 0.00047,
+          "p_wilcoxon_one": 5e-05,
+          "ws_auc_signed": 0.5362,
+          "ws_ci95": [
+            0.5155,
+            0.5567
+          ]
+        },
+        "ebfbam_aligned": {
+          "n_subj": 163,
+          "sign_match_frac": 0.6319,
+          "sign_ci95": [
+            0.5583,
+            0.7055
+          ],
+          "p_sign_one": 0.00047,
+          "p_wilcoxon_one": 5e-05,
+          "ws_auc_signed": 0.5362,
+          "ws_ci95": [
+            0.5162,
+            0.5557
+          ]
+        },
+        "cs_auc_off": 0.5269,
+        "cs_auc_aligned": 0.5338,
+        "delta_meta": 0.0046,
+        "delta_meta_p": 0.3772,
+        "lo_load": {
+          "ws_signed": 0.5561,
+          "sign_frac": 0.6369,
+          "p_sign": 0.00037
+        },
+        "hi_load": {
+          "ws_signed": 0.517,
+          "sign_frac": 0.5764,
+          "p_sign": 0.03988
+        },
+        "bh_q_sign": 0.00118,
+        "l1_sig": true
+      },
+      {
+        "id": "F1-04",
+        "desc": "L10_low_pv_shift [Pause-Voiced 0Hz]",
+        "pred_dir": "-",
+        "in_f1": true,
+        "align_off": {
+          "n_subj": 163,
+          "sign_match_frac": 0.638,
+          "sign_ci95": [
+            0.5644,
+            0.7117
+          ],
+          "p_sign_one": 0.00026,
+          "p_wilcoxon_one": 0.00094,
+          "ws_auc_signed": 0.528,
+          "ws_ci95": [
+            0.508,
+            0.5503
+          ]
+        },
+        "ebfbam_aligned": {
+          "n_subj": 163,
+          "sign_match_frac": 0.638,
+          "sign_ci95": [
+            0.5706,
+            0.7117
+          ],
+          "p_sign_one": 0.00026,
+          "p_wilcoxon_one": 0.00094,
+          "ws_auc_signed": 0.528,
+          "ws_ci95": [
+            0.5063,
+            0.5501
+          ]
+        },
+        "cs_auc_off": 0.5228,
+        "cs_auc_aligned": 0.5228,
+        "delta_meta": -0.0011,
+        "delta_meta_p": 0.6008,
+        "lo_load": {
+          "ws_signed": 0.5191,
+          "sign_frac": 0.6115,
+          "p_sign": 0.00324
+        },
+        "hi_load": {
+          "ws_signed": 0.5457,
+          "sign_frac": 0.5764,
+          "p_sign": 0.03988
+        },
+        "bh_q_sign": 0.00087,
+        "l1_sig": true
+      },
+      {
+        "id": "F1-05",
+        "desc": "PLV(G2_aud, G3_eye, B3, Voiced)",
+        "pred_dir": "-",
+        "in_f1": true,
+        "align_off": {
+          "n_subj": 163,
+          "sign_match_frac": 0.5951,
+          "sign_ci95": [
+            0.5215,
+            0.6687
+          ],
+          "p_sign_one": 0.00925,
+          "p_wilcoxon_one": 0.00796,
+          "ws_auc_signed": 0.5247,
+          "ws_ci95": [
+            0.5047,
+            0.545
+          ]
+        },
+        "ebfbam_aligned": {
+          "n_subj": 163,
+          "sign_match_frac": 0.5951,
+          "sign_ci95": [
+            0.5215,
+            0.6687
+          ],
+          "p_sign_one": 0.00925,
+          "p_wilcoxon_one": 0.00796,
+          "ws_auc_signed": 0.5247,
+          "ws_ci95": [
+            0.5041,
+            0.5456
+          ]
+        },
+        "cs_auc_off": 0.5234,
+        "cs_auc_aligned": 0.5234,
+        "delta_meta": -0.0154,
+        "delta_meta_p": 0.9721,
+        "lo_load": {
+          "ws_signed": 0.5255,
+          "sign_frac": 0.5796,
+          "p_sign": 0.02755
+        },
+        "hi_load": {
+          "ws_signed": 0.5195,
+          "sign_frac": 0.5556,
+          "p_sign": 0.10558
+        },
+        "bh_q_sign": 0.01156,
+        "l1_sig": true
+      },
+      {
+        "id": "F1-06",
+        "desc": "PLV(L10_low, G2_aud15, B3, Voiced)",
+        "pred_dir": "-",
+        "in_f1": true,
+        "align_off": {
+          "n_subj": 163,
+          "sign_match_frac": 0.5706,
+          "sign_ci95": [
+            0.4969,
+            0.6442
+          ],
+          "p_sign_one": 0.04227,
+          "p_wilcoxon_one": 0.04287,
+          "ws_auc_signed": 0.5246,
+          "ws_ci95": [
+            0.5055,
+            0.5441
+          ]
+        },
+        "ebfbam_aligned": {
+          "n_subj": 163,
+          "sign_match_frac": 0.5706,
+          "sign_ci95": [
+            0.4908,
+            0.6442
+          ],
+          "p_sign_one": 0.04227,
+          "p_wilcoxon_one": 0.04287,
+          "ws_auc_signed": 0.5246,
+          "ws_ci95": [
+            0.5047,
+            0.5436
+          ]
+        },
+        "cs_auc_off": 0.5251,
+        "cs_auc_aligned": 0.5251,
+        "delta_meta": -0.0093,
+        "delta_meta_p": 0.9062,
+        "lo_load": {
+          "ws_signed": 0.5151,
+          "sign_frac": 0.5541,
+          "p_sign": 0.10074
+        },
+        "hi_load": {
+          "ws_signed": 0.548,
+          "sign_frac": 0.6389,
+          "p_sign": 0.00054
+        },
+        "bh_q_sign": 0.04227,
+        "l1_sig": false
+      },
+      {
+        "id": "F1-07",
+        "desc": "wPLI(G2_aud, G3_eye, B3, All)",
+        "pred_dir": "-",
+        "in_f1": true,
+        "align_off": {
+          "n_subj": 163,
+          "sign_match_frac": 0.6135,
+          "sign_ci95": [
+            0.5399,
+            0.6871
+          ],
+          "p_sign_one": 0.00233,
+          "p_wilcoxon_one": 0.01145,
+          "ws_auc_signed": 0.5211,
+          "ws_ci95": [
+            0.5018,
+            0.5397
+          ]
+        },
+        "ebfbam_aligned": {
+          "n_subj": 163,
+          "sign_match_frac": 0.6135,
+          "sign_ci95": [
+            0.5399,
+            0.6933
+          ],
+          "p_sign_one": 0.00233,
+          "p_wilcoxon_one": 0.01145,
+          "ws_auc_signed": 0.5211,
+          "ws_ci95": [
+            0.5015,
+            0.5406
+          ]
+        },
+        "cs_auc_off": 0.5189,
+        "cs_auc_aligned": 0.5189,
+        "delta_meta": -0.0087,
+        "delta_meta_p": 0.8443,
+        "lo_load": {
+          "ws_signed": 0.5117,
+          "sign_frac": 0.5478,
+          "p_sign": 0.1319
+        },
+        "hi_load": {
+          "ws_signed": 0.5253,
+          "sign_frac": 0.6111,
+          "p_sign": 0.00477
+        },
+        "bh_q_sign": 0.00466,
+        "l1_sig": true
+      },
+      {
+        "id": "F1-08",
+        "desc": "wPLI(L10_high, G2_aud15, B1, All)",
+        "pred_dir": "-",
+        "in_f1": true,
+        "align_off": {
+          "n_subj": 163,
+          "sign_match_frac": 0.6074,
+          "sign_ci95": [
+            0.5337,
+            0.6871
+          ],
+          "p_sign_one": 0.00378,
+          "p_wilcoxon_one": 0.0002,
+          "ws_auc_signed": 0.5371,
+          "ws_ci95": [
+            0.5173,
+            0.5576
+          ]
+        },
+        "ebfbam_aligned": {
+          "n_subj": 163,
+          "sign_match_frac": 0.6074,
+          "sign_ci95": [
+            0.5337,
+            0.681
+          ],
+          "p_sign_one": 0.00378,
+          "p_wilcoxon_one": 0.0002,
+          "ws_auc_signed": 0.5371,
+          "ws_ci95": [
+            0.517,
+            0.5565
+          ]
+        },
+        "cs_auc_off": 0.5374,
+        "cs_auc_aligned": 0.5374,
+        "delta_meta": 0.0045,
+        "delta_meta_p": 0.3852,
+        "lo_load": {
+          "ws_signed": 0.5373,
+          "sign_frac": 0.6433,
+          "p_sign": 0.00021
+        },
+        "hi_load": {
+          "ws_signed": 0.5397,
+          "sign_frac": 0.6181,
+          "p_sign": 0.00288
+        },
+        "bh_q_sign": 0.0063,
+        "l1_sig": true
+      },
+      {
+        "id": "F1-09",
+        "desc": "env_corr(L10_high, L10_low, B2, Pause)",
+        "pred_dir": "-",
+        "in_f1": true,
+        "align_off": {
+          "n_subj": 163,
+          "sign_match_frac": 0.5706,
+          "sign_ci95": [
+            0.4908,
+            0.6442
+          ],
+          "p_sign_one": 0.04227,
+          "p_wilcoxon_one": 0.0024,
+          "ws_auc_signed": 0.5386,
+          "ws_ci95": [
+            0.5181,
+            0.5584
+          ]
+        },
+        "ebfbam_aligned": {
+          "n_subj": 163,
+          "sign_match_frac": 0.5706,
+          "sign_ci95": [
+            0.4968,
+            0.6503
+          ],
+          "p_sign_one": 0.04227,
+          "p_wilcoxon_one": 0.0024,
+          "ws_auc_signed": 0.5386,
+          "ws_ci95": [
+            0.5179,
+            0.5585
+          ]
+        },
+        "cs_auc_off": 0.5314,
+        "cs_auc_aligned": 0.5314,
+        "delta_meta": 0.0036,
+        "delta_meta_p": 0.4371,
+        "lo_load": {
+          "ws_signed": 0.5504,
+          "sign_frac": 0.5924,
+          "p_sign": 0.01256
+        },
+        "hi_load": {
+          "ws_signed": 0.5263,
+          "sign_frac": 0.5417,
+          "p_sign": 0.17968
+        },
+        "bh_q_sign": 0.04227,
+        "l1_sig": false
+      },
+      {
+        "id": "F1-10",
+        "desc": "Gate1 -r_h [Voiced]",
+        "pred_dir": "+",
+        "in_f1": true,
+        "align_off": {
+          "n_subj": 163,
+          "sign_match_frac": 0.6012,
+          "sign_ci95": [
+            0.5276,
+            0.6748
+          ],
+          "p_sign_one": 0.00598,
+          "p_wilcoxon_one": 0.0007,
+          "ws_auc_signed": 0.5375,
+          "ws_ci95": [
+            0.5153,
+            0.5574
+          ]
+        },
+        "ebfbam_aligned": {
+          "n_subj": 163,
+          "sign_match_frac": 0.6012,
+          "sign_ci95": [
+            0.5215,
+            0.6748
+          ],
+          "p_sign_one": 0.00598,
+          "p_wilcoxon_one": 0.0007,
+          "ws_auc_signed": 0.5375,
+          "ws_ci95": [
+            0.5166,
+            0.5571
+          ]
+        },
+        "cs_auc_off": 0.5252,
+        "cs_auc_aligned": 0.5252,
+        "delta_meta": -0.0021,
+        "delta_meta_p": 0.6667,
+        "lo_load": {
+          "ws_signed": 0.5492,
+          "sign_frac": 0.6178,
+          "p_sign": 0.00196
+        },
+        "hi_load": {
+          "ws_signed": 0.5022,
+          "sign_frac": 0.5486,
+          "p_sign": 0.13931
+        },
+        "bh_q_sign": 0.00854,
+        "l1_sig": true
+      },
+      {
+        "id": "NC-01",
+        "desc": "[NEG-CTRL] -log(L10_low/L10_high) [Pause]",
+        "pred_dir": "+",
+        "in_f1": false,
+        "align_off": {
+          "n_subj": 163,
+          "sign_match_frac": 0.5153,
+          "sign_ci95": [
+            0.4416,
+            0.5951
+          ],
+          "p_sign_one": 0.37708,
+          "p_wilcoxon_one": 0.29283,
+          "ws_auc_signed": 0.5075,
+          "ws_ci95": [
+            0.4856,
+            0.5302
+          ]
+        },
+        "ebfbam_aligned": {
+          "n_subj": 163,
+          "sign_match_frac": 0.5153,
+          "sign_ci95": [
+            0.4356,
+            0.5951
+          ],
+          "p_sign_one": 0.37708,
+          "p_wilcoxon_one": 0.29283,
+          "ws_auc_signed": 0.5075,
+          "ws_ci95": [
+            0.4856,
+            0.5286
+          ]
+        },
+        "cs_auc_off": 0.5022,
+        "cs_auc_aligned": 0.5022,
+        "delta_meta": -0.0076,
+        "delta_meta_p": 0.9162,
+        "lo_load": {
+          "ws_signed": 0.5219,
+          "sign_frac": 0.5223,
+          "p_sign": 0.31609
+        },
+        "hi_load": {
+          "ws_signed": 0.4988,
+          "sign_frac": 0.4861,
+          "p_sign": 0.66147
+        },
+        "bh_q_sign": null,
+        "l1_sig": false
+      },
+      {
+        "id": "NC-02",
+        "desc": "[NEG-CTRL] env_corr(G1_art, G3_pose, B4>5Hz)",
+        "pred_dir": "-",
+        "in_f1": false,
+        "align_off": {
+          "n_subj": 163,
+          "sign_match_frac": 0.4785,
+          "sign_ci95": [
+            0.4049,
+            0.5583
+          ],
+          "p_sign_one": 0.73448,
+          "p_wilcoxon_one": 0.5814,
+          "ws_auc_signed": 0.5012,
+          "ws_ci95": [
+            0.4793,
+            0.5232
+          ]
+        },
+        "ebfbam_aligned": {
+          "n_subj": 163,
+          "sign_match_frac": 0.4785,
+          "sign_ci95": [
+            0.4049,
+            0.5583
+          ],
+          "p_sign_one": 0.73448,
+          "p_wilcoxon_one": 0.5814,
+          "ws_auc_signed": 0.5012,
+          "ws_ci95": [
+            0.4788,
+            0.5229
+          ]
+        },
+        "cs_auc_off": 0.4998,
+        "cs_auc_aligned": 0.4998,
+        "delta_meta": -0.0095,
+        "delta_meta_p": 0.9002,
+        "lo_load": {
+          "ws_signed": 0.5016,
+          "sign_frac": 0.4968,
+          "p_sign": 0.56338
+        },
+        "hi_load": {
+          "ws_signed": 0.5055,
+          "sign_frac": 0.5486,
+          "p_sign": 0.13931
+        },
+        "bh_q_sign": null,
+        "l1_sig": false
+      }
+    ],
+    "f1_n_sig": 8,
+    "f1_total": 10
+  },
+  "L2_benchmark": {
+    "A0": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5937,
+      "Cross-Subject AUC SD (5-fold)": 0.0204,
+      "Cross-Subject AUC 95% CI": [
+        0.5687,
+        0.6184
+      ],
+      "Within-Subject AUC": 0.6013,
+      "Within-Subject AUC 95% CI": [
+        0.5766,
+        0.6273
+      ],
+      "ACC": 0.5718,
+      "ACC SD (5-fold)": 0.0254,
+      "Macro-F1": 0.5687,
+      "Macro-F1 SD (5-fold)": 0.0242,
+      "Question-Stratified AUC": 0.5938,
+      "Question-Stratified AUC SD (5-fold)": 0.0199,
+      "High-Load Within-Subject AUC": 0.5763,
+      "Low-Load Within-Subject AUC": 0.6188,
+      "High-Load Cross-Subject AUC": 0.5711,
+      "Low-Load Cross-Subject AUC": 0.6053,
+      "Delta Cross-Subject AUC | Metadata": 0.0614,
+      "Delta Cross-Subject AUC | Metadata p": 0.001,
+      "Delta Within-Subject AUC | Metadata": 0.0393,
+      "Delta Within-Subject AUC | Metadata p": 0.003,
+      "description": "Audio anchor (HuBERT-large EB-DR)"
+    },
+    "A0_SR": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5956,
+      "Cross-Subject AUC SD (5-fold)": 0.0243,
+      "Cross-Subject AUC 95% CI": [
+        0.571,
+        0.6201
+      ],
+      "Within-Subject AUC": 0.6036,
+      "Within-Subject AUC 95% CI": [
+        0.5799,
+        0.6279
+      ],
+      "ACC": 0.5733,
+      "ACC SD (5-fold)": 0.0198,
+      "Macro-F1": 0.5677,
+      "Macro-F1 SD (5-fold)": 0.0185,
+      "Question-Stratified AUC": 0.5959,
+      "Question-Stratified AUC SD (5-fold)": 0.0266,
+      "High-Load Within-Subject AUC": 0.5827,
+      "Low-Load Within-Subject AUC": 0.6181,
+      "High-Load Cross-Subject AUC": 0.5761,
+      "Low-Load Cross-Subject AUC": 0.6057,
+      "Delta Cross-Subject AUC | Metadata": 0.0639,
+      "Delta Cross-Subject AUC | Metadata p": 0.001,
+      "Delta Within-Subject AUC | Metadata": 0.0416,
+      "Delta Within-Subject AUC | Metadata p": 0.002,
+      "description": "Audio anchor + speechrate JointDR"
+    },
+    "V0": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5429,
+      "Cross-Subject AUC SD (5-fold)": 0.0177,
+      "Cross-Subject AUC 95% CI": [
+        0.5213,
+        0.5646
+      ],
+      "Within-Subject AUC": 0.5497,
+      "Within-Subject AUC 95% CI": [
+        0.5292,
+        0.5735
+      ],
+      "ACC": 0.5159,
+      "ACC SD (5-fold)": 0.031,
+      "Macro-F1": 0.5083,
+      "Macro-F1 SD (5-fold)": 0.0265,
+      "Question-Stratified AUC": 0.5464,
+      "Question-Stratified AUC SD (5-fold)": 0.0167,
+      "High-Load Within-Subject AUC": 0.5215,
+      "Low-Load Within-Subject AUC": 0.5694,
+      "High-Load Cross-Subject AUC": 0.5209,
+      "Low-Load Cross-Subject AUC": 0.555,
+      "Delta Cross-Subject AUC | Metadata": 0.0134,
+      "Delta Cross-Subject AUC | Metadata p": 0.1688,
+      "Delta Within-Subject AUC | Metadata": -0.0091,
+      "Delta Within-Subject AUC | Metadata p": 0.7173,
+      "description": "Phase 2 L10 visual anchor"
+    },
+    "B1_CalAdd": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5991,
+      "Cross-Subject AUC SD (5-fold)": 0.0196,
+      "Cross-Subject AUC 95% CI": [
+        0.5732,
+        0.6224
+      ],
+      "Within-Subject AUC": 0.6032,
+      "Within-Subject AUC 95% CI": [
+        0.5782,
+        0.6281
+      ],
+      "ACC": 0.5743,
+      "ACC SD (5-fold)": 0.0269,
+      "Macro-F1": 0.5659,
+      "Macro-F1 SD (5-fold)": 0.0217,
+      "Question-Stratified AUC": 0.6025,
+      "Question-Stratified AUC SD (5-fold)": 0.0218,
+      "High-Load Within-Subject AUC": 0.5737,
+      "Low-Load Within-Subject AUC": 0.6265,
+      "High-Load Cross-Subject AUC": 0.5719,
+      "Low-Load Cross-Subject AUC": 0.6132,
+      "Delta Cross-Subject AUC | Metadata": 0.0665,
+      "Delta Cross-Subject AUC | Metadata p": 0.001,
+      "Delta Within-Subject AUC | Metadata": 0.0405,
+      "Delta Within-Subject AUC | Metadata p": 0.004,
+      "description": "Phase 2 strongest closed AV: CalAdd(A0, V0)"
+    },
+    "B1_CalAdd_SR": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.6011,
+      "Cross-Subject AUC SD (5-fold)": 0.024,
+      "Cross-Subject AUC 95% CI": [
+        0.5762,
+        0.6245
+      ],
+      "Within-Subject AUC": 0.6042,
+      "Within-Subject AUC 95% CI": [
+        0.5803,
+        0.6279
+      ],
+      "ACC": 0.5762,
+      "ACC SD (5-fold)": 0.0171,
+      "Macro-F1": 0.5597,
+      "Macro-F1 SD (5-fold)": 0.0228,
+      "Question-Stratified AUC": 0.6039,
+      "Question-Stratified AUC SD (5-fold)": 0.0247,
+      "High-Load Within-Subject AUC": 0.579,
+      "Low-Load Within-Subject AUC": 0.6236,
+      "High-Load Cross-Subject AUC": 0.5762,
+      "Low-Load Cross-Subject AUC": 0.6139,
+      "Delta Cross-Subject AUC | Metadata": 0.069,
+      "Delta Cross-Subject AUC | Metadata p": 0.001,
+      "Delta Within-Subject AUC | Metadata": 0.0429,
+      "Delta Within-Subject AUC | Metadata p": 0.002,
+      "description": "CalAdd(A0_SR, V0)"
+    },
+    "Phys_Raw": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5373,
+      "Cross-Subject AUC SD (5-fold)": 0.0188,
+      "Cross-Subject AUC 95% CI": [
+        0.5195,
+        0.5541
+      ],
+      "Within-Subject AUC": 0.5537,
+      "Within-Subject AUC 95% CI": [
+        0.5344,
+        0.574
+      ],
+      "ACC": 0.5254,
+      "ACC SD (5-fold)": 0.0088,
+      "Macro-F1": 0.5226,
+      "Macro-F1 SD (5-fold)": 0.0089,
+      "Question-Stratified AUC": 0.5346,
+      "Question-Stratified AUC SD (5-fold)": 0.018,
+      "High-Load Within-Subject AUC": 0.5276,
+      "Low-Load Within-Subject AUC": 0.5773,
+      "High-Load Cross-Subject AUC": 0.5188,
+      "Low-Load Cross-Subject AUC": 0.5468,
+      "Delta Cross-Subject AUC | Metadata": 0.0067,
+      "Delta Cross-Subject AUC | Metadata p": 0.2338,
+      "Delta Within-Subject AUC | Metadata": -0.0082,
+      "Delta Within-Subject AUC | Metadata p": 0.7562,
+      "description": "Low-dim Phys (~140d), Raw (Cond A)"
+    },
+    "Phys_EBFBAM_Only": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.545,
+      "Cross-Subject AUC SD (5-fold)": 0.0284,
+      "Cross-Subject AUC 95% CI": [
+        0.5265,
+        0.5618
+      ],
+      "Within-Subject AUC": 0.5586,
+      "Within-Subject AUC 95% CI": [
+        0.5372,
+        0.5803
+      ],
+      "ACC": 0.5076,
+      "ACC SD (5-fold)": 0.0415,
+      "Macro-F1": 0.4824,
+      "Macro-F1 SD (5-fold)": 0.0855,
+      "Question-Stratified AUC": 0.5415,
+      "Question-Stratified AUC SD (5-fold)": 0.0248,
+      "High-Load Within-Subject AUC": 0.5329,
+      "Low-Load Within-Subject AUC": 0.5821,
+      "High-Load Cross-Subject AUC": 0.5211,
+      "Low-Load Cross-Subject AUC": 0.5576,
+      "Delta Cross-Subject AUC | Metadata": 0.0126,
+      "Delta Cross-Subject AUC | Metadata p": 0.0909,
+      "Delta Within-Subject AUC | Metadata": -0.0025,
+      "Delta Within-Subject AUC | Metadata p": 0.5834,
+      "description": "Low-dim Phys, Causal EB-FBAM only (no EB-DR)"
+    },
+    "Phys_EQ_rand": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5382,
+      "Cross-Subject AUC SD (5-fold)": 0.0142,
+      "Cross-Subject AUC 95% CI": [
+        0.5207,
+        0.5546
+      ],
+      "Within-Subject AUC": 0.5496,
+      "Within-Subject AUC 95% CI": [
+        0.531,
+        0.5683
+      ],
+      "ACC": 0.5263,
+      "ACC SD (5-fold)": 0.0164,
+      "Macro-F1": 0.5113,
+      "Macro-F1 SD (5-fold)": 0.0227,
+      "Question-Stratified AUC": 0.537,
+      "Question-Stratified AUC SD (5-fold)": 0.0136,
+      "High-Load Within-Subject AUC": 0.5408,
+      "Low-Load Within-Subject AUC": 0.5653,
+      "High-Load Cross-Subject AUC": 0.5331,
+      "Low-Load Cross-Subject AUC": 0.5392,
+      "Delta Cross-Subject AUC | Metadata": 0.008,
+      "Delta Cross-Subject AUC | Metadata p": 0.2408,
+      "Delta Within-Subject AUC | Metadata": -0.0125,
+      "Delta Within-Subject AUC | Metadata p": 0.8312,
+      "description": "Low-dim Phys, EQ-rand fixed-seed (no TTA)"
+    },
+    "Phys_B_EBDR": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5625,
+      "Cross-Subject AUC SD (5-fold)": 0.0275,
+      "Cross-Subject AUC 95% CI": [
+        0.5399,
+        0.5822
+      ],
+      "Within-Subject AUC": 0.5653,
+      "Within-Subject AUC 95% CI": [
+        0.5437,
+        0.5873
+      ],
+      "ACC": 0.5364,
+      "ACC SD (5-fold)": 0.01,
+      "Macro-F1": 0.5313,
+      "Macro-F1 SD (5-fold)": 0.0133,
+      "Question-Stratified AUC": 0.5587,
+      "Question-Stratified AUC SD (5-fold)": 0.0276,
+      "High-Load Within-Subject AUC": 0.5379,
+      "Low-Load Within-Subject AUC": 0.5869,
+      "High-Load Cross-Subject AUC": 0.5421,
+      "Low-Load Cross-Subject AUC": 0.5734,
+      "Delta Cross-Subject AUC | Metadata": 0.0292,
+      "Delta Cross-Subject AUC | Metadata p": 0.004,
+      "Delta Within-Subject AUC | Metadata": 0.0031,
+      "Delta Within-Subject AUC | Metadata p": 0.4096,
+      "description": "Low-dim Phys, EB-DR-Causal only (Cond B)"
+    },
+    "Phys_C_EBFBAM_EBDR": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5612,
+      "Cross-Subject AUC SD (5-fold)": 0.0281,
+      "Cross-Subject AUC 95% CI": [
+        0.539,
+        0.5808
+      ],
+      "Within-Subject AUC": 0.5657,
+      "Within-Subject AUC 95% CI": [
+        0.5444,
+        0.5875
+      ],
+      "ACC": 0.5363,
+      "ACC SD (5-fold)": 0.0085,
+      "Macro-F1": 0.5335,
+      "Macro-F1 SD (5-fold)": 0.01,
+      "Question-Stratified AUC": 0.5574,
+      "Question-Stratified AUC SD (5-fold)": 0.028,
+      "High-Load Within-Subject AUC": 0.5382,
+      "Low-Load Within-Subject AUC": 0.5879,
+      "High-Load Cross-Subject AUC": 0.5395,
+      "Low-Load Cross-Subject AUC": 0.5726,
+      "Delta Cross-Subject AUC | Metadata": 0.0281,
+      "Delta Cross-Subject AUC | Metadata p": 0.009,
+      "Delta Within-Subject AUC | Metadata": 0.0025,
+      "Delta Within-Subject AUC | Metadata p": 0.4316,
+      "description": "Low-dim Phys, Causal EB-FBAM + EB-DR (Cond C)"
+    },
+    "FAFA_SpecFilter": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5082,
+      "Cross-Subject AUC SD (5-fold)": 0.0107,
+      "Cross-Subject AUC 95% CI": [
+        0.4984,
+        0.519
+      ],
+      "Within-Subject AUC": 0.5322,
+      "Within-Subject AUC 95% CI": [
+        0.5107,
+        0.5542
+      ],
+      "ACC": 0.4958,
+      "ACC SD (5-fold)": 0.0695,
+      "Macro-F1": 0.3763,
+      "Macro-F1 SD (5-fold)": 0.0486,
+      "Question-Stratified AUC": 0.5065,
+      "Question-Stratified AUC SD (5-fold)": 0.0125,
+      "High-Load Within-Subject AUC": 0.5298,
+      "Low-Load Within-Subject AUC": 0.5422,
+      "High-Load Cross-Subject AUC": 0.4959,
+      "Low-Load Cross-Subject AUC": 0.5144,
+      "Delta Cross-Subject AUC | Metadata": -0.0082,
+      "Delta Cross-Subject AUC | Metadata p": 0.9041,
+      "Delta Within-Subject AUC | Metadata": -0.0132,
+      "Delta Within-Subject AUC | Metadata p": 0.9311,
+      "description": "CVPRW FAFA-Adapt (SpecFilter+SE, raw neural)"
+    },
+    "FAFA_SpecFilter_EBDR": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.4905,
+      "Cross-Subject AUC SD (5-fold)": 0.0254,
+      "Cross-Subject AUC 95% CI": [
+        0.4729,
+        0.5087
+      ],
+      "Within-Subject AUC": 0.4919,
+      "Within-Subject AUC 95% CI": [
+        0.4722,
+        0.5111
+      ],
+      "ACC": 0.5045,
+      "ACC SD (5-fold)": 0.0635,
+      "Macro-F1": 0.4155,
+      "Macro-F1 SD (5-fold)": 0.0539,
+      "Question-Stratified AUC": 0.4889,
+      "Question-Stratified AUC SD (5-fold)": 0.0265,
+      "High-Load Within-Subject AUC": 0.4894,
+      "Low-Load Within-Subject AUC": 0.4956,
+      "High-Load Cross-Subject AUC": 0.4953,
+      "Low-Load Cross-Subject AUC": 0.4858,
+      "Delta Cross-Subject AUC | Metadata": -0.0023,
+      "Delta Cross-Subject AUC | Metadata p": 0.8312,
+      "Delta Within-Subject AUC | Metadata": -0.0073,
+      "Delta Within-Subject AUC | Metadata p": 0.9481,
+      "description": "CVPRW FAFA-Adapt (SpecFilter+SE + EB-DR)"
+    },
+    "FAFA_GRL": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5069,
+      "Cross-Subject AUC SD (5-fold)": 0.0102,
+      "Cross-Subject AUC 95% CI": [
+        0.4967,
+        0.5183
+      ],
+      "Within-Subject AUC": 0.5204,
+      "Within-Subject AUC 95% CI": [
+        0.4987,
+        0.5437
+      ],
+      "ACC": 0.4848,
+      "ACC SD (5-fold)": 0.0759,
+      "Macro-F1": 0.3482,
+      "Macro-F1 SD (5-fold)": 0.0342,
+      "Question-Stratified AUC": 0.5066,
+      "Question-Stratified AUC SD (5-fold)": 0.0121,
+      "High-Load Within-Subject AUC": 0.5185,
+      "Low-Load Within-Subject AUC": 0.5288,
+      "High-Load Cross-Subject AUC": 0.5099,
+      "Low-Load Cross-Subject AUC": 0.5048,
+      "Delta Cross-Subject AUC | Metadata": -0.006,
+      "Delta Cross-Subject AUC | Metadata p": 0.9121,
+      "Delta Within-Subject AUC | Metadata": -0.0153,
+      "Delta Within-Subject AUC | Metadata p": 0.984,
+      "description": "CVPRW FAFA-Adapt (+Subject-GRL, raw neural)"
+    },
+    "FAFA_GRL_EBDR": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.4926,
+      "Cross-Subject AUC SD (5-fold)": 0.0302,
+      "Cross-Subject AUC 95% CI": [
+        0.4748,
+        0.5098
+      ],
+      "Within-Subject AUC": 0.4891,
+      "Within-Subject AUC 95% CI": [
+        0.4703,
+        0.5079
+      ],
+      "ACC": 0.4752,
+      "ACC SD (5-fold)": 0.0559,
+      "Macro-F1": 0.4032,
+      "Macro-F1 SD (5-fold)": 0.0624,
+      "Question-Stratified AUC": 0.4933,
+      "Question-Stratified AUC SD (5-fold)": 0.0268,
+      "High-Load Within-Subject AUC": 0.4856,
+      "Low-Load Within-Subject AUC": 0.4978,
+      "High-Load Cross-Subject AUC": 0.4979,
+      "Low-Load Cross-Subject AUC": 0.4892,
+      "Delta Cross-Subject AUC | Metadata": -0.0241,
+      "Delta Cross-Subject AUC | Metadata p": 0.999,
+      "Delta Within-Subject AUC | Metadata": -0.0442,
+      "Delta Within-Subject AUC | Metadata p": 1.0,
+      "description": "CVPRW FAFA-Adapt (+Subject-GRL + EB-DR)"
+    },
+    "MA_V_Pure": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5543,
+      "Cross-Subject AUC SD (5-fold)": 0.0173,
+      "Cross-Subject AUC 95% CI": [
+        0.533,
+        0.5751
+      ],
+      "Within-Subject AUC": 0.5636,
+      "Within-Subject AUC 95% CI": [
+        0.5448,
+        0.5873
+      ],
+      "ACC": 0.5429,
+      "ACC SD (5-fold)": 0.0196,
+      "Macro-F1": 0.5399,
+      "Macro-F1 SD (5-fold)": 0.0178,
+      "Question-Stratified AUC": 0.5568,
+      "Question-Stratified AUC SD (5-fold)": 0.0134,
+      "High-Load Within-Subject AUC": 0.5318,
+      "Low-Load Within-Subject AUC": 0.5892,
+      "High-Load Cross-Subject AUC": 0.5251,
+      "Low-Load Cross-Subject AUC": 0.5706,
+      "Delta Cross-Subject AUC | Metadata": 0.0222,
+      "Delta Cross-Subject AUC | Metadata p": 0.04,
+      "Delta Within-Subject AUC | Metadata": 0.0039,
+      "Delta Within-Subject AUC | Metadata p": 0.4156,
+      "description": "Mainline A Pure Visual (100% L10 bands+BSRC)"
+    },
+    "MA_V_VAD": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5566,
+      "Cross-Subject AUC SD (5-fold)": 0.0175,
+      "Cross-Subject AUC 95% CI": [
+        0.5344,
+        0.5766
+      ],
+      "Within-Subject AUC": 0.5658,
+      "Within-Subject AUC 95% CI": [
+        0.545,
+        0.5882
+      ],
+      "ACC": 0.5335,
+      "ACC SD (5-fold)": 0.0248,
+      "Macro-F1": 0.5322,
+      "Macro-F1 SD (5-fold)": 0.0237,
+      "Question-Stratified AUC": 0.5574,
+      "Question-Stratified AUC SD (5-fold)": 0.0144,
+      "High-Load Within-Subject AUC": 0.5449,
+      "Low-Load Within-Subject AUC": 0.5877,
+      "High-Load Cross-Subject AUC": 0.5314,
+      "Low-Load Cross-Subject AUC": 0.5705,
+      "Delta Cross-Subject AUC | Metadata": 0.0243,
+      "Delta Cross-Subject AUC | Metadata p": 0.03,
+      "Delta Within-Subject AUC | Metadata": 0.007,
+      "Delta Within-Subject AUC | Metadata p": 0.3297,
+      "description": "Mainline A Visual + Audio-VAD BSRC/pv_shift"
+    },
+    "MA_V_Plus_Phys": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.5674,
+      "Cross-Subject AUC SD (5-fold)": 0.0241,
+      "Cross-Subject AUC 95% CI": [
+        0.5463,
+        0.5876
+      ],
+      "Within-Subject AUC": 0.5694,
+      "Within-Subject AUC 95% CI": [
+        0.5486,
+        0.5901
+      ],
+      "ACC": 0.546,
+      "ACC SD (5-fold)": 0.0125,
+      "Macro-F1": 0.5413,
+      "Macro-F1 SD (5-fold)": 0.0199,
+      "Question-Stratified AUC": 0.567,
+      "Question-Stratified AUC SD (5-fold)": 0.0239,
+      "High-Load Within-Subject AUC": 0.5336,
+      "Low-Load Within-Subject AUC": 0.5957,
+      "High-Load Cross-Subject AUC": 0.5416,
+      "Low-Load Cross-Subject AUC": 0.5811,
+      "Delta Cross-Subject AUC | Metadata": 0.0344,
+      "Delta Cross-Subject AUC | Metadata p": 0.002,
+      "Delta Within-Subject AUC | Metadata": 0.0068,
+      "Delta Within-Subject AUC | Metadata p": 0.3197,
+      "description": "CalAdd(MA_V_Pure, Phys_C_EBFBAM_EBDR)"
+    },
+    "MA_AV_A0": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.6027,
+      "Cross-Subject AUC SD (5-fold)": 0.022,
+      "Cross-Subject AUC 95% CI": [
+        0.5777,
+        0.6266
+      ],
+      "Within-Subject AUC": 0.6054,
+      "Within-Subject AUC 95% CI": [
+        0.5811,
+        0.631
+      ],
+      "ACC": 0.5679,
+      "ACC SD (5-fold)": 0.0252,
+      "Macro-F1": 0.5646,
+      "Macro-F1 SD (5-fold)": 0.0239,
+      "Question-Stratified AUC": 0.6055,
+      "Question-Stratified AUC SD (5-fold)": 0.0235,
+      "High-Load Within-Subject AUC": 0.5756,
+      "Low-Load Within-Subject AUC": 0.6297,
+      "High-Load Cross-Subject AUC": 0.5763,
+      "Low-Load Cross-Subject AUC": 0.6164,
+      "Delta Cross-Subject AUC | Metadata": 0.0706,
+      "Delta Cross-Subject AUC | Metadata p": 0.001,
+      "Delta Within-Subject AUC | Metadata": 0.0431,
+      "Delta Within-Subject AUC | Metadata p": 0.004,
+      "description": "CalAdd(A0, MA_V_Pure, Phys_C_EBFBAM_EBDR)"
+    },
+    "MA_AV_A0SR": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.6034,
+      "Cross-Subject AUC SD (5-fold)": 0.0253,
+      "Cross-Subject AUC 95% CI": [
+        0.5787,
+        0.6263
+      ],
+      "Within-Subject AUC": 0.608,
+      "Within-Subject AUC 95% CI": [
+        0.5841,
+        0.6325
+      ],
+      "ACC": 0.5794,
+      "ACC SD (5-fold)": 0.0246,
+      "Macro-F1": 0.5727,
+      "Macro-F1 SD (5-fold)": 0.0212,
+      "Question-Stratified AUC": 0.605,
+      "Question-Stratified AUC SD (5-fold)": 0.027,
+      "High-Load Within-Subject AUC": 0.5803,
+      "Low-Load Within-Subject AUC": 0.6293,
+      "High-Load Cross-Subject AUC": 0.5786,
+      "Low-Load Cross-Subject AUC": 0.6164,
+      "Delta Cross-Subject AUC | Metadata": 0.0716,
+      "Delta Cross-Subject AUC | Metadata p": 0.001,
+      "Delta Within-Subject AUC | Metadata": 0.0448,
+      "Delta Within-Subject AUC | Metadata p": 0.003,
+      "description": "CalAdd(A0_SR, MA_V_Pure, Phys_C_EBFBAM_EBDR)"
+    },
+    "MA_AV_A0SR_Vonly": {
+      "n_clips": 3423,
+      "n_subjects": 163,
+      "Cross-Subject AUC": 0.6015,
+      "Cross-Subject AUC SD (5-fold)": 0.0248,
+      "Cross-Subject AUC 95% CI": [
+        0.5768,
+        0.6242
+      ],
+      "Within-Subject AUC": 0.6053,
+      "Within-Subject AUC 95% CI": [
+        0.582,
+        0.629
+      ],
+      "ACC": 0.5625,
+      "ACC SD (5-fold)": 0.0245,
+      "Macro-F1": 0.5417,
+      "Macro-F1 SD (5-fold)": 0.0333,
+      "Question-Stratified AUC": 0.604,
+      "Question-Stratified AUC SD (5-fold)": 0.0267,
+      "High-Load Within-Subject AUC": 0.5768,
+      "Low-Load Within-Subject AUC": 0.6252,
+      "High-Load Cross-Subject AUC": 0.5768,
+      "Low-Load Cross-Subject AUC": 0.6146,
+      "Delta Cross-Subject AUC | Metadata": 0.0697,
+      "Delta Cross-Subject AUC | Metadata p": 0.001,
+      "Delta Within-Subject AUC | Metadata": 0.0427,
+      "Delta Within-Subject AUC | Metadata p": 0.003,
+      "description": "CalAdd(A0_SR, MA_V_Pure)"
+    }
+  },
+  "L2_primary_F2_holm4": [
+    {
+      "id": "H_L2_1",
+      "label": "MA_V_Pure vs V0 (Pure Visual Breakthrough)",
+      "comparison": {
+        "cross_subject_auc": {
+          "new": 0.5543,
+          "ref": 0.5429,
+          "delta": 0.0114,
+          "ci95": [
+            -0.0022,
+            0.0245
+          ],
+          "se": 0.0068,
+          "p_one_gt0": 0.049,
+          "p_two": 0.098,
+          "paired_mde80_one": 0.0169,
+          "paired_mde80_two": 0.019
+        },
+        "within_subject_auc": {
+          "new": 0.5636,
+          "ref": 0.5497,
+          "delta": 0.0139,
+          "ci95": [
+            -0.002,
+            0.029
+          ],
+          "se": 0.008,
+          "p_one_gt0": 0.047,
+          "p_two": 0.094,
+          "paired_mde80_one": 0.0199,
+          "paired_mde80_two": 0.0224
+        }
+      },
+      "p_holm_cs": 0.051,
+      "p_holm_ws": 0.141
+    },
+    {
+      "id": "H_L2_2",
+      "label": "MA_V_Pure vs FAFA_SpecFilter_EBDR (vs CVPRW Freq)",
+      "comparison": {
+        "cross_subject_auc": {
+          "new": 0.5543,
+          "ref": 0.4905,
+          "delta": 0.0638,
+          "ci95": [
+            0.0367,
+            0.09
+          ],
+          "se": 0.0131,
+          "p_one_gt0": 0.0005,
+          "p_two": 0.001,
+          "paired_mde80_one": 0.0326,
+          "paired_mde80_two": 0.0368
+        },
+        "within_subject_auc": {
+          "new": 0.5636,
+          "ref": 0.4919,
+          "delta": 0.0716,
+          "ci95": [
+            0.042,
+            0.0995
+          ],
+          "se": 0.0145,
+          "p_one_gt0": 0.0005,
+          "p_two": 0.001,
+          "paired_mde80_one": 0.0359,
+          "paired_mde80_two": 0.0405
+        }
+      },
+      "p_holm_cs": 0.002,
+      "p_holm_ws": 0.002
+    },
+    {
+      "id": "H_L2_3",
+      "label": "Phys_EBFBAM_Only vs Phys_Raw (Causal EB-FBAM Gain)",
+      "comparison": {
+        "cross_subject_auc": {
+          "new": 0.545,
+          "ref": 0.5373,
+          "delta": 0.0076,
+          "ci95": [
+            0.0001,
+            0.015
+          ],
+          "se": 0.0038,
+          "p_one_gt0": 0.0255,
+          "p_two": 0.051,
+          "paired_mde80_one": 0.0094,
+          "paired_mde80_two": 0.0106
+        },
+        "within_subject_auc": {
+          "new": 0.5586,
+          "ref": 0.5537,
+          "delta": 0.0049,
+          "ci95": [
+            -0.0038,
+            0.0136
+          ],
+          "se": 0.0045,
+          "p_one_gt0": 0.1444,
+          "p_two": 0.2889,
+          "paired_mde80_one": 0.0112,
+          "paired_mde80_two": 0.0126
+        }
+      },
+      "p_holm_cs": 0.051,
+      "p_holm_ws": 0.2888
+    },
+    {
+      "id": "H_L2_4",
+      "label": "MA_AV_A0 vs A0 (AV Gain over Audio Anchor)",
+      "comparison": {
+        "cross_subject_auc": {
+          "new": 0.6027,
+          "ref": 0.5937,
+          "delta": 0.009,
+          "ci95": [
+            0.0012,
+            0.0165
+          ],
+          "se": 0.0039,
+          "p_one_gt0": 0.0115,
+          "p_two": 0.023,
+          "paired_mde80_one": 0.0096,
+          "paired_mde80_two": 0.0109
+        },
+        "within_subject_auc": {
+          "new": 0.6054,
+          "ref": 0.6013,
+          "delta": 0.0041,
+          "ci95": [
+            -0.0037,
+            0.012
+          ],
+          "se": 0.0041,
+          "p_one_gt0": 0.1644,
+          "p_two": 0.3288,
+          "paired_mde80_one": 0.0101,
+          "paired_mde80_two": 0.0114
+        }
+      },
+      "p_holm_cs": 0.0345,
+      "p_holm_ws": 0.2888
+    }
+  ],
+  "L2_secondary": {
+    "Phys_EBFBAM_Only vs Phys_EQ_rand": {
+      "cross_subject_auc": {
+        "new": 0.545,
+        "ref": 0.5382,
+        "delta": 0.0067,
+        "ci95": [
+          -0.0053,
+          0.0189
+        ],
+        "se": 0.0061,
+        "p_one_gt0": 0.1264,
+        "p_two": 0.2529,
+        "paired_mde80_one": 0.0151,
+        "paired_mde80_two": 0.017
+      },
+      "within_subject_auc": {
+        "new": 0.5586,
+        "ref": 0.5496,
+        "delta": 0.009,
+        "ci95": [
+          -0.0053,
+          0.0238
+        ],
+        "se": 0.0075,
+        "p_one_gt0": 0.1254,
+        "p_two": 0.2509,
+        "paired_mde80_one": 0.0187,
+        "paired_mde80_two": 0.0211
+      }
+    },
+    "Phys_C_EBFBAM_EBDR vs Phys_B_EBDR": {
+      "cross_subject_auc": {
+        "new": 0.5612,
+        "ref": 0.5625,
+        "delta": -0.0013,
+        "ci95": [
+          -0.0031,
+          0.0007
+        ],
+        "se": 0.001,
+        "p_one_gt0": 0.8936,
+        "p_two": 0.2139,
+        "paired_mde80_one": 0.0024,
+        "paired_mde80_two": 0.0027
+      },
+      "within_subject_auc": {
+        "new": 0.5657,
+        "ref": 0.5653,
+        "delta": 0.0004,
+        "ci95": [
+          -0.0024,
+          0.003
+        ],
+        "se": 0.0014,
+        "p_one_gt0": 0.3943,
+        "p_two": 0.7886,
+        "paired_mde80_one": 0.0034,
+        "paired_mde80_two": 0.0038
+      }
+    },
+    "MA_V_Pure vs FAFA_GRL_EBDR": {
+      "cross_subject_auc": {
+        "new": 0.5543,
+        "ref": 0.4926,
+        "delta": 0.0617,
+        "ci95": [
+          0.0358,
+          0.0884
+        ],
+        "se": 0.0135,
+        "p_one_gt0": 0.0005,
+        "p_two": 0.001,
+        "paired_mde80_one": 0.0337,
+        "paired_mde80_two": 0.0379
+      },
+      "within_subject_auc": {
+        "new": 0.5636,
+        "ref": 0.4891,
+        "delta": 0.0745,
+        "ci95": [
+          0.0465,
+          0.1037
+        ],
+        "se": 0.0144,
+        "p_one_gt0": 0.0005,
+        "p_two": 0.001,
+        "paired_mde80_one": 0.0359,
+        "paired_mde80_two": 0.0404
+      }
+    },
+    "MA_V_VAD vs MA_V_Pure": {
+      "cross_subject_auc": {
+        "new": 0.5566,
+        "ref": 0.5543,
+        "delta": 0.0023,
+        "ci95": [
+          -0.0019,
+          0.0064
+        ],
+        "se": 0.0022,
+        "p_one_gt0": 0.1499,
+        "p_two": 0.2999,
+        "paired_mde80_one": 0.0054,
+        "paired_mde80_two": 0.0061
+      },
+      "within_subject_auc": {
+        "new": 0.5658,
+        "ref": 0.5636,
+        "delta": 0.0022,
+        "ci95": [
+          -0.0032,
+          0.008
+        ],
+        "se": 0.0029,
+        "p_one_gt0": 0.2179,
+        "p_two": 0.4358,
+        "paired_mde80_one": 0.0071,
+        "paired_mde80_two": 0.008
+      }
+    },
+    "MA_V_Plus_Phys vs MA_V_Pure": {
+      "cross_subject_auc": {
+        "new": 0.5674,
+        "ref": 0.5543,
+        "delta": 0.0131,
+        "ci95": [
+          -0.0038,
+          0.0303
+        ],
+        "se": 0.0087,
+        "p_one_gt0": 0.0655,
+        "p_two": 0.1309,
+        "paired_mde80_one": 0.0217,
+        "paired_mde80_two": 0.0245
+      },
+      "within_subject_auc": {
+        "new": 0.5694,
+        "ref": 0.5636,
+        "delta": 0.0059,
+        "ci95": [
+          -0.0123,
+          0.0243
+        ],
+        "se": 0.0093,
+        "p_one_gt0": 0.2459,
+        "p_two": 0.4918,
+        "paired_mde80_one": 0.023,
+        "paired_mde80_two": 0.0259
+      }
+    },
+    "MA_AV_A0 vs B1_CalAdd": {
+      "cross_subject_auc": {
+        "new": 0.6027,
+        "ref": 0.5991,
+        "delta": 0.0036,
+        "ci95": [
+          -0.0022,
+          0.0093
+        ],
+        "se": 0.0029,
+        "p_one_gt0": 0.1099,
+        "p_two": 0.2199,
+        "paired_mde80_one": 0.0073,
+        "paired_mde80_two": 0.0082
+      },
+      "within_subject_auc": {
+        "new": 0.6054,
+        "ref": 0.6032,
+        "delta": 0.0022,
+        "ci95": [
+          -0.0043,
+          0.0091
+        ],
+        "se": 0.0034,
+        "p_one_gt0": 0.2569,
+        "p_two": 0.5137,
+        "paired_mde80_one": 0.0085,
+        "paired_mde80_two": 0.0096
+      }
+    },
+    "MA_AV_A0SR vs A0_SR": {
+      "cross_subject_auc": {
+        "new": 0.6034,
+        "ref": 0.5956,
+        "delta": 0.0077,
+        "ci95": [
+          0.0009,
+          0.0143
+        ],
+        "se": 0.0033,
+        "p_one_gt0": 0.011,
+        "p_two": 0.022,
+        "paired_mde80_one": 0.0082,
+        "paired_mde80_two": 0.0093
+      },
+      "within_subject_auc": {
+        "new": 0.608,
+        "ref": 0.6036,
+        "delta": 0.0044,
+        "ci95": [
+          -0.0032,
+          0.0119
+        ],
+        "se": 0.0039,
+        "p_one_gt0": 0.1349,
+        "p_two": 0.2699,
+        "paired_mde80_one": 0.0096,
+        "paired_mde80_two": 0.0108
+      }
+    },
+    "MA_AV_A0SR vs B1_CalAdd_SR": {
+      "cross_subject_auc": {
+        "new": 0.6034,
+        "ref": 0.6011,
+        "delta": 0.0023,
+        "ci95": [
+          -0.0028,
+          0.0074
+        ],
+        "se": 0.0026,
+        "p_one_gt0": 0.1814,
+        "p_two": 0.3628,
+        "paired_mde80_one": 0.0064,
+        "paired_mde80_two": 0.0072
+      },
+      "within_subject_auc": {
+        "new": 0.608,
+        "ref": 0.6042,
+        "delta": 0.0037,
+        "ci95": [
+          -0.002,
+          0.0097
+        ],
+        "se": 0.003,
+        "p_one_gt0": 0.0985,
+        "p_two": 0.1969,
+        "paired_mde80_one": 0.0074,
+        "paired_mde80_two": 0.0084
+      }
+    },
+    "MA_AV_A0SR_Vonly vs A0_SR": {
+      "cross_subject_auc": {
+        "new": 0.6015,
+        "ref": 0.5956,
+        "delta": 0.0059,
+        "ci95": [
+          0.0001,
+          0.0109
+        ],
+        "se": 0.0027,
+        "p_one_gt0": 0.024,
+        "p_two": 0.048,
+        "paired_mde80_one": 0.0068,
+        "paired_mde80_two": 0.0077
+      },
+      "within_subject_auc": {
+        "new": 0.6053,
+        "ref": 0.6036,
+        "delta": 0.0017,
+        "ci95": [
+          -0.0046,
+          0.0076
+        ],
+        "se": 0.0031,
+        "p_one_gt0": 0.2949,
+        "p_two": 0.5897,
+        "paired_mde80_one": 0.0076,
+        "paired_mde80_two": 0.0086
+      }
+    },
+    "MA_AV_A0SR_Vonly vs B1_CalAdd_SR": {
+      "cross_subject_auc": {
+        "new": 0.6015,
+        "ref": 0.6011,
+        "delta": 0.0004,
+        "ci95": [
+          -0.0039,
+          0.0048
+        ],
+        "se": 0.0022,
+        "p_one_gt0": 0.4238,
+        "p_two": 0.8476,
+        "paired_mde80_one": 0.0055,
+        "paired_mde80_two": 0.0062
+      },
+      "within_subject_auc": {
+        "new": 0.6053,
+        "ref": 0.6042,
+        "delta": 0.001,
+        "ci95": [
+          -0.004,
+          0.0059
+        ],
+        "se": 0.0025,
+        "p_one_gt0": 0.3178,
+        "p_two": 0.6357,
+        "paired_mde80_one": 0.0062,
+        "paired_mde80_two": 0.007
+      }
+    }
+  },
+  "L3_kocmi_signal_and_block": [
+    {
+      "model": "Phys_C_EBFBAM_EBDR",
+      "intervention": "KO-1 PhaseRand(G2_aud) [Audio Coupling]",
+      "ko_type": "ko1_phase",
+      "target": "G2_aud",
+      "n_affected_cols": 86,
+      "mean_dCS_per_draw": 0.0096,
+      "sd_dCS_across_draws": 0.0038,
+      "mean_dWS_per_draw": 0.0106,
+      "paired_dCS_vs_meanKO": 0.0054,
+      "paired_dCS_ci95": [
+        -0.0033,
+        0.0141
+      ],
+      "paired_dWS_vs_meanKO": 0.0074,
+      "paired_dWS_ci95": [
+        -0.004,
+        0.0183
+      ],
+      "kocmi_mad_norm": 0.4421
+    },
+    {
+      "model": "Phys_C_EBFBAM_EBDR",
+      "intervention": "KO-1 PhaseRand(G3_pose) [Head-Pose Coupling]",
+      "ko_type": "ko1_phase",
+      "target": "G3_pose",
+      "n_affected_cols": 37,
+      "mean_dCS_per_draw": -0.0014,
+      "sd_dCS_across_draws": 0.0024,
+      "mean_dWS_per_draw": 0.0007,
+      "paired_dCS_vs_meanKO": -0.0027,
+      "paired_dCS_ci95": [
+        -0.0084,
+        0.0029
+      ],
+      "paired_dWS_vs_meanKO": 0.0,
+      "paired_dWS_ci95": [
+        -0.0073,
+        0.0078
+      ],
+      "kocmi_mad_norm": 0.2679
+    },
+    {
+      "model": "Phys_C_EBFBAM_EBDR",
+      "intervention": "KO-1 PhaseRand(G3_eye) [Eye/Brow Coupling]",
+      "ko_type": "ko1_phase",
+      "target": "G3_eye",
+      "n_affected_cols": 37,
+      "mean_dCS_per_draw": -0.002,
+      "sd_dCS_across_draws": 0.002,
+      "mean_dWS_per_draw": -0.0025,
+      "paired_dCS_vs_meanKO": -0.0032,
+      "paired_dCS_ci95": [
+        -0.0074,
+        0.0007
+      ],
+      "paired_dWS_vs_meanKO": -0.0035,
+      "paired_dWS_ci95": [
+        -0.0091,
+        0.0018
+      ],
+      "kocmi_mad_norm": 0.2083
+    },
+    {
+      "model": "Phys_C_EBFBAM_EBDR",
+      "intervention": "KO-1 PhaseRand(L10_low) [Upper-Face Coupling]",
+      "ko_type": "ko1_phase",
+      "target": "L10_low",
+      "n_affected_cols": 48,
+      "mean_dCS_per_draw": 0.008,
+      "sd_dCS_across_draws": 0.0031,
+      "mean_dWS_per_draw": 0.0108,
+      "paired_dCS_vs_meanKO": 0.0054,
+      "paired_dCS_ci95": [
+        -0.0004,
+        0.0114
+      ],
+      "paired_dWS_vs_meanKO": 0.0077,
+      "paired_dWS_ci95": [
+        0.0001,
+        0.0153
+      ],
+      "kocmi_mad_norm": 0.3334
+    },
+    {
+      "model": "Phys_C_EBFBAM_EBDR",
+      "intervention": "KO-2 CircShift>=2s(G2_aud+VAD) [AV Alignment]",
+      "ko_type": "ko2_shift",
+      "target": "G2_aud",
+      "n_affected_cols": 95,
+      "mean_dCS_per_draw": 0.0116,
+      "sd_dCS_across_draws": 0.0045,
+      "mean_dWS_per_draw": 0.0125,
+      "paired_dCS_vs_meanKO": 0.0063,
+      "paired_dCS_ci95": [
+        -0.0026,
+        0.0157
+      ],
+      "paired_dWS_vs_meanKO": 0.0059,
+      "paired_dWS_ci95": [
+        -0.0058,
+        0.0167
+      ],
+      "kocmi_mad_norm": 0.4655
+    },
+    {
+      "model": "Phys_C_EBFBAM_EBDR",
+      "intervention": "KO-2 CircShift>=2s(L10_low) [Region Alignment]",
+      "ko_type": "ko2_shift",
+      "target": "L10_low",
+      "n_affected_cols": 48,
+      "mean_dCS_per_draw": 0.0074,
+      "sd_dCS_across_draws": 0.0025,
+      "mean_dWS_per_draw": 0.0105,
+      "paired_dCS_vs_meanKO": 0.0046,
+      "paired_dCS_ci95": [
+        -0.0016,
+        0.0107
+      ],
+      "paired_dWS_vs_meanKO": 0.0065,
+      "paired_dWS_ci95": [
+        -0.0016,
+        0.015
+      ],
+      "kocmi_mad_norm": 0.3397
+    },
+    {
+      "model": "Phys_C_EBFBAM_EBDR",
+      "intervention": "KO-2b SameSubjSameLbl Swap(Gate1_VAD)",
+      "ko_type": "ko_block_swap",
+      "target": "KO-2b SameSubjSameLbl Swap(Gate1_VAD)",
+      "n_affected_cols": 6,
+      "mean_dCS_per_draw": -0.0018,
+      "sd_dCS_across_draws": 0.0006,
+      "mean_dWS_per_draw": -0.0004,
+      "paired_dCS_vs_meanKO": -0.0025,
+      "paired_dCS_ci95": [
+        -0.0042,
+        -0.0007
+      ],
+      "paired_dWS_vs_meanKO": -0.0007,
+      "paired_dWS_ci95": [
+        -0.0043,
+        0.0031
+      ],
+      "kocmi_mad_norm": 0.1486
+    },
+    {
+      "model": "Phys_C_EBFBAM_EBDR",
+      "intervention": "KO-2c SameSubjSameLbl Swap(VAD_Timing+PV_Shift)",
+      "ko_type": "ko_block_swap",
+      "target": "KO-2c SameSubjSameLbl Swap(VAD_Timing+PV_Shift)",
+      "n_affected_cols": 5,
+      "mean_dCS_per_draw": -0.0025,
+      "sd_dCS_across_draws": 0.001,
+      "mean_dWS_per_draw": -0.002,
+      "paired_dCS_vs_meanKO": -0.0061,
+      "paired_dCS_ci95": [
+        -0.0093,
+        -0.0033
+      ],
+      "paired_dWS_vs_meanKO": -0.0059,
+      "paired_dWS_ci95": [
+        -0.0102,
+        -0.0016
+      ],
+      "kocmi_mad_norm": 0.2098
+    },
+    {
+      "model": "Phys_C_EBFBAM_EBDR",
+      "intervention": "KO-3a SameSubjSameLbl Swap(BSRC_Voiced+All)",
+      "ko_type": "ko_block_swap",
+      "target": "KO-3a SameSubjSameLbl Swap(BSRC_Voiced+All)",
+      "n_affected_cols": 7,
+      "mean_dCS_per_draw": -0.0014,
+      "sd_dCS_across_draws": 0.0009,
+      "mean_dWS_per_draw": -0.0017,
+      "paired_dCS_vs_meanKO": -0.0028,
+      "paired_dCS_ci95": [
+        -0.0055,
+        0.0002
+      ],
+      "paired_dWS_vs_meanKO": -0.0022,
+      "paired_dWS_ci95": [
+        -0.0066,
+        0.0024
+      ],
+      "kocmi_mad_norm": 0.2253
+    },
+    {
+      "model": "Phys_C_EBFBAM_EBDR",
+      "intervention": "KO-3b SameSubjSameLbl Swap(All amp_ratio)",
+      "ko_type": "ko_block_swap",
+      "target": "KO-3b SameSubjSameLbl Swap(All amp_ratio)",
+      "n_affected_cols": 56,
+      "mean_dCS_per_draw": -0.0073,
+      "sd_dCS_across_draws": 0.0021,
+      "mean_dWS_per_draw": -0.0067,
+      "paired_dCS_vs_meanKO": -0.0186,
+      "paired_dCS_ci95": [
+        -0.027,
+        -0.0105
+      ],
+      "paired_dWS_vs_meanKO": -0.022,
+      "paired_dWS_ci95": [
+        -0.0315,
+        -0.0114
+      ],
+      "kocmi_mad_norm": 0.5598
+    },
+    {
+      "model": "Phys_C_EBFBAM_EBDR",
+      "intervention": "KO-3c SameSubjSameLbl Swap(All PLV+wPLI+env_corr)",
+      "ko_type": "ko_block_swap",
+      "target": "KO-3c SameSubjSameLbl Swap(All PLV+wPLI+env_corr)",
+      "n_affected_cols": 91,
+      "mean_dCS_per_draw": -0.004,
+      "sd_dCS_across_draws": 0.0022,
+      "mean_dWS_per_draw": -0.0018,
+      "paired_dCS_vs_meanKO": -0.017,
+      "paired_dCS_ci95": [
+        -0.023,
+        -0.0105
+      ],
+      "paired_dWS_vs_meanKO": -0.0141,
+      "paired_dWS_ci95": [
+        -0.0227,
+        -0.0046
+      ],
+      "kocmi_mad_norm": 0.6292
+    }
+  ],
+  "L3_kocmi_visual_bands": [
+    {
+      "model": "MA_V_Pure+B4_ctrl",
+      "band_block": "B1_B2_low_slow",
+      "zero_mask_dCS": 0.0061,
+      "zero_mask_dCS_ci95": [
+        -0.0003,
+        0.013
+      ],
+      "zero_mask_dWS": 0.0076,
+      "ko_swap_mean_dCS": -0.0005,
+      "ko_swap_mean_dWS": 0.0011,
+      "kocmi_mad_norm": 0.2699,
+      "spec_vs_B4_dCS": -0.0057,
+      "spec_vs_B4_ci95": [
+        -0.0115,
+        0.0003
+      ],
+      "spec_vs_B4_p": 0.969
+    },
+    {
+      "model": "MA_V_Pure+B4_ctrl",
+      "band_block": "B0_high_0hz",
+      "zero_mask_dCS": -0.002,
+      "zero_mask_dCS_ci95": [
+        -0.0143,
+        0.0119
+      ],
+      "zero_mask_dWS": 0.0011,
+      "ko_swap_mean_dCS": -0.0016,
+      "ko_swap_mean_dWS": -0.0007,
+      "kocmi_mad_norm": 0.537,
+      "spec_vs_B4_dCS": -0.0106,
+      "spec_vs_B4_ci95": [
+        -0.0187,
+        -0.0032
+      ],
+      "spec_vs_B4_p": 0.997
+    },
+    {
+      "model": "MA_V_Pure+B4_ctrl",
+      "band_block": "B3_high_fast",
+      "zero_mask_dCS": 0.0052,
+      "zero_mask_dCS_ci95": [
+        -0.0018,
+        0.0123
+      ],
+      "zero_mask_dWS": 0.0083,
+      "ko_swap_mean_dCS": 0.0014,
+      "ko_swap_mean_dWS": 0.0037,
+      "kocmi_mad_norm": 0.3336,
+      "spec_vs_B4_dCS": -0.0051,
+      "spec_vs_B4_ci95": [
+        -0.0116,
+        0.0013
+      ],
+      "spec_vs_B4_p": 0.9431
+    },
+    {
+      "model": "MA_V_Pure+B4_ctrl",
+      "band_block": "BSRC_diff_d1",
+      "zero_mask_dCS": 0.0,
+      "zero_mask_dCS_ci95": [
+        -0.0,
+        0.0001
+      ],
+      "zero_mask_dWS": 0.0002,
+      "ko_swap_mean_dCS": 0.0,
+      "ko_swap_mean_dWS": 0.0001,
+      "kocmi_mad_norm": 0.001,
+      "spec_vs_B4_dCS": -0.0026,
+      "spec_vs_B4_ci95": [
+        -0.0071,
+        0.0018
+      ],
+      "spec_vs_B4_p": 0.8841
+    },
+    {
+      "model": "MA_V_Pure+B4_ctrl",
+      "band_block": "BSRC_6d",
+      "zero_mask_dCS": 0.0114,
+      "zero_mask_dCS_ci95": [
+        0.0001,
+        0.0238
+      ],
+      "zero_mask_dWS": 0.0138,
+      "ko_swap_mean_dCS": -0.0013,
+      "ko_swap_mean_dWS": 0.0011,
+      "kocmi_mad_norm": 0.5366,
+      "spec_vs_B4_dCS": -0.0115,
+      "spec_vs_B4_ci95": [
+        -0.0191,
+        -0.0046
+      ],
+      "spec_vs_B4_p": 0.999
+    },
+    {
+      "model": "MA_V_Pure+B4_ctrl",
+      "band_block": "B4_ctrl_gt5Hz",
+      "zero_mask_dCS": -0.0024,
+      "zero_mask_dCS_ci95": [
+        -0.0116,
+        0.0076
+      ],
+      "zero_mask_dWS": -0.0027,
+      "ko_swap_mean_dCS": 0.0048,
+      "ko_swap_mean_dWS": 0.0074,
+      "kocmi_mad_norm": 0.4683,
+      "spec_vs_B4_dCS": 0.0,
+      "spec_vs_B4_ci95": [
+        0.0,
+        0.0
+      ],
+      "spec_vs_B4_p": 1.0
+    }
+  ],
+  "Gate5_audit": {
+    "RF1_anchor_parity": {
+      "diffs": {
+        "A0_CS_diff": 0.0,
+        "V0_CS_diff": 0.0,
+        "B1_CS_diff": 0.0
+      },
+      "passed": true
+    },
+    "RF3_fafa_telemetry": {
+      "specfilter_delta_std": 0.009310512244701386,
+      "specfilter_subj_probe_acc": 0.9862258953168044,
+      "grl_delta_std": 0.009872136202951272,
+      "grl_subj_probe_acc": 0.9889807162534435,
+      "fold0_subj_chance": 0.030303030303030304
+    },
+    "RF4_fusion_vs_best_unimodal": {
+      "deltas": {
+        "MA_AV_A0_minus_A0": 0.009,
+        "MA_AV_A0SR_minus_A0SR": 0.0078,
+        "MA_AV_A0SR_Vonly_minus_A0SR": 0.0059
+      },
+      "triggered": false
+    },
+    "visual_c2_c3_check_MA_V_Pure": {
+      "CS_gt_0.55": true,
+      "Delta_Meta_p_lt_0.05": true,
+      "CS": 0.5543,
+      "WS": 0.5636,
+      "Delta_Meta": 0.0222,
+      "Delta_Meta_p": 0.04
+    }
+  }
+}

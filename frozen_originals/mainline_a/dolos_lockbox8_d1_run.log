@@ -1,0 +1,14 @@
+[DOLOS-8] Physical extraction ok: 198/198 in 4.3s
+[DOLOS-8] X_ctrl non-finite counts before median impute: {'duration_s': 198, 'rel_pos': 0, 'srank': 0, 'male': 0, 'female': 0}
+  DOLOS Lockbox-8: 8 eps | 198 clips | 61 statements (Guest=31) | 7 WS dual-label pairs
+  [D0 DOLOS Lockbox-8 EB-FBAM Manipulation Check]: 12/12 PASS
+  ID    DOLOS Lockbox-8 Target (oriented by pred_dir)  |    IVW            CI95  p_perm |   Ctrl  p_ctrl |  Guest    Reg |  WS_pr
+  CC-1  VAD voiced_ratio (Cross-Corpus Invariant)      | 0.4301 [0.155,0.663]  0.7006 | 0.4777  0.5648 | 0.5713 0.2008 | 0.5965 (5/7)
+  CC-2a MDPE->DOLOS Zero-Shot 3d VAD                   | 0.4393 [0.270,0.595]  0.7568 | 0.5104  0.4673 | 0.5551 0.2158 | 0.4993 (3/7)
+  CC-2b MDPE->DOLOS Zero-Shot 71d SelReg               | 0.5024 [0.324,0.690]  0.4965 | 0.4309  0.7664 | 0.5305 0.6048 | 0.5197 (5/7)
+  CC-3a G3_eye B2 Voiced (High-Arousal Leakage Flip)   | 0.6240 [0.436,0.791]  0.1611 | 0.6126  0.1220 | 0.5457 0.6939 | 0.5428 (5/7)
+  CC-3b G3_pose B2 Voiced (Head Flip vs MDPE Freeze)   | 0.5333 [0.351,0.708]  0.3437 | 0.4919  0.5262 | 0.4545 0.5358 | 0.6262 (4/7)
+  CC-4  wPLI(G2_aud, G3_eye, B3 All) [Decoupling -]    | 0.5894 [0.387,0.751]  0.2119 | 0.5682  0.2625 | 0.5627 0.6010 | 0.4251 (3/7)
+  CC-5  DOLOS Dev-65 -> Lockbox-8 VAD_Only (3d)        | 0.4828 [0.203,0.719]  0.5451 | 0.5063  0.4775 | 0.5166 0.4624 | 0.5133 (6/7)
+  D-NC  [NEG-CTRL] env_corr(G1_art,G3_pose,B4>5Hz)     | 0.4946 [0.358,0.635]  0.5365 | 0.5187  0.3999 | 0.3826 0.7465 | 0.3527 (1/7)
+[SAVED] /bigdisk/lhg/projects/multi-mod-cheat/04_实验/阶段L/l5_mdpe/mainline_a/dolos_lockbox8_d0_d1_results.json in 8.4s.

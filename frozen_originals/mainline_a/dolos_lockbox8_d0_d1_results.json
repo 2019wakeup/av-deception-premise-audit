@@ -1,0 +1,236 @@
+{
+  "protocol": "PREREG-MAINLINE-A-LOCKBOX-v1.0 (DOLOS-8 D0+D1 completion)",
+  "execution_date": "2026-12-16 12:01:41",
+  "episodes_available": 8,
+  "episodes_missing": [
+    "HPlXvaGFJ3I"
+  ],
+  "n_clips": 198,
+  "n_statements": 61,
+  "n_guest_statements": 31,
+  "n_ws_dual_label_pairs": 7,
+  "X_ctrl_nonfinite_imputed": {
+    "duration_s": 198,
+    "rel_pos": 0,
+    "srank": 0,
+    "male": 0,
+    "female": 0
+  },
+  "D0_ebfbam_check": {
+    "G1_art__B1_0.05_0.5__All": {
+      "icc_before": 0.1357,
+      "icc_after": 0.0,
+      "icc_eq": 0.19,
+      "p_perm": 0.001,
+      "pass": true
+    },
+    "G1_art__B2_0.5_2.0__All": {
+      "icc_before": 0.3917,
+      "icc_after": 0.0,
+      "icc_eq": 0.2884,
+      "p_perm": 0.001,
+      "pass": true
+    },
+    "G1_art__B3_2.0_5.0__All": {
+      "icc_before": 0.3726,
+      "icc_after": 0.0,
+      "icc_eq": 0.4991,
+      "p_perm": 0.001,
+      "pass": true
+    },
+    "G2_aud__B1_0.05_0.5__All": {
+      "icc_before": 0.5811,
+      "icc_after": 0.0,
+      "icc_eq": 0.7195,
+      "p_perm": 0.001,
+      "pass": true
+    },
+    "G2_aud__B2_0.5_2.0__All": {
+      "icc_before": 0.742,
+      "icc_after": 0.0,
+      "icc_eq": 0.829,
+      "p_perm": 0.001,
+      "pass": true
+    },
+    "G2_aud__B3_2.0_5.0__All": {
+      "icc_before": 0.8044,
+      "icc_after": 0.0,
+      "icc_eq": 0.8855,
+      "p_perm": 0.001,
+      "pass": true
+    },
+    "G3_pose__B1_0.05_0.5__All": {
+      "icc_before": 0.1857,
+      "icc_after": 0.0,
+      "icc_eq": 0.1457,
+      "p_perm": 0.001,
+      "pass": true
+    },
+    "G3_pose__B2_0.5_2.0__All": {
+      "icc_before": 0.2522,
+      "icc_after": 0.0,
+      "icc_eq": 0.3549,
+      "p_perm": 0.001,
+      "pass": true
+    },
+    "G3_pose__B3_2.0_5.0__All": {
+      "icc_before": 0.2885,
+      "icc_after": 0.0,
+      "icc_eq": 0.3821,
+      "p_perm": 0.001,
+      "pass": true
+    },
+    "G3_eye__B1_0.05_0.5__All": {
+      "icc_before": 0.0702,
+      "icc_after": 0.0,
+      "icc_eq": 0.0802,
+      "p_perm": 0.001,
+      "pass": true
+    },
+    "G3_eye__B2_0.5_2.0__All": {
+      "icc_before": 0.2027,
+      "icc_after": 0.0,
+      "icc_eq": 0.2133,
+      "p_perm": 0.001,
+      "pass": true
+    },
+    "G3_eye__B3_2.0_5.0__All": {
+      "icc_before": 0.1285,
+      "icc_after": 0.0,
+      "icc_eq": 0.1869,
+      "p_perm": 0.001,
+      "pass": true
+    }
+  },
+  "D0_pass_count": "12/12",
+  "D1_cross_corpus_results": {
+    "CC-1": {
+      "E3b_IVW": 0.4301,
+      "E3b_IVW_ci95": [
+        0.1547,
+        0.6627
+      ],
+      "p_perm_one": 0.70063,
+      "E3b_IVW_ctrl": 0.4777,
+      "p_ctrl_one": 0.56484,
+      "Guest_IVW": 0.5713,
+      "Regular_IVW": 0.2008,
+      "WS_pairs_mean": 0.5965,
+      "WS_pairs_pos": "5/7",
+      "desc": "VAD voiced_ratio (Cross-Corpus Invariant)",
+      "pred_dir": "+"
+    },
+    "CC-2a": {
+      "E3b_IVW": 0.4393,
+      "E3b_IVW_ci95": [
+        0.2701,
+        0.5953
+      ],
+      "p_perm_one": 0.75682,
+      "E3b_IVW_ctrl": 0.5104,
+      "p_ctrl_one": 0.46735,
+      "Guest_IVW": 0.5551,
+      "Regular_IVW": 0.2158,
+      "WS_pairs_mean": 0.4993,
+      "WS_pairs_pos": "3/7",
+      "desc": "MDPE->DOLOS Zero-Shot 3d VAD",
+      "pred_dir": "+"
+    },
+    "CC-2b": {
+      "E3b_IVW": 0.5024,
+      "E3b_IVW_ci95": [
+        0.3241,
+        0.6896
+      ],
+      "p_perm_one": 0.49645,
+      "E3b_IVW_ctrl": 0.4309,
+      "p_ctrl_one": 0.76642,
+      "Guest_IVW": 0.5305,
+      "Regular_IVW": 0.6048,
+      "WS_pairs_mean": 0.5197,
+      "WS_pairs_pos": "5/7",
+      "desc": "MDPE->DOLOS Zero-Shot 71d SelReg",
+      "pred_dir": "+"
+    },
+    "CC-3a": {
+      "E3b_IVW": 0.624,
+      "E3b_IVW_ci95": [
+        0.4358,
+        0.791
+      ],
+      "p_perm_one": 0.16108,
+      "E3b_IVW_ctrl": 0.6126,
+      "p_ctrl_one": 0.12199,
+      "Guest_IVW": 0.5457,
+      "Regular_IVW": 0.6939,
+      "WS_pairs_mean": 0.5428,
+      "WS_pairs_pos": "5/7",
+      "desc": "G3_eye B2 Voiced (High-Arousal Leakage Flip)",
+      "pred_dir": "+"
+    },
+    "CC-3b": {
+      "E3b_IVW": 0.5333,
+      "E3b_IVW_ci95": [
+        0.3513,
+        0.7079
+      ],
+      "p_perm_one": 0.34367,
+      "E3b_IVW_ctrl": 0.4919,
+      "p_ctrl_one": 0.52615,
+      "Guest_IVW": 0.4545,
+      "Regular_IVW": 0.5358,
+      "WS_pairs_mean": 0.6262,
+      "WS_pairs_pos": "4/7",
+      "desc": "G3_pose B2 Voiced (Head Flip vs MDPE Freeze)",
+      "pred_dir": "+"
+    },
+    "CC-4": {
+      "E3b_IVW": 0.5894,
+      "E3b_IVW_ci95": [
+        0.3872,
+        0.7514
+      ],
+      "p_perm_one": 0.21188,
+      "E3b_IVW_ctrl": 0.5682,
+      "p_ctrl_one": 0.26247,
+      "Guest_IVW": 0.5627,
+      "Regular_IVW": 0.601,
+      "WS_pairs_mean": 0.4251,
+      "WS_pairs_pos": "3/7",
+      "desc": "wPLI(G2_aud, G3_eye, B3 All) [Decoupling -]",
+      "pred_dir": "-"
+    },
+    "CC-5": {
+      "E3b_IVW": 0.4828,
+      "E3b_IVW_ci95": [
+        0.203,
+        0.7187
+      ],
+      "p_perm_one": 0.54505,
+      "E3b_IVW_ctrl": 0.5063,
+      "p_ctrl_one": 0.47755,
+      "Guest_IVW": 0.5166,
+      "Regular_IVW": 0.4624,
+      "WS_pairs_mean": 0.5133,
+      "WS_pairs_pos": "6/7",
+      "desc": "DOLOS Dev-65 -> Lockbox-8 VAD_Only (3d)",
+      "pred_dir": "+"
+    },
+    "D-NC": {
+      "E3b_IVW": 0.4946,
+      "E3b_IVW_ci95": [
+        0.3579,
+        0.6349
+      ],
+      "p_perm_one": 0.53655,
+      "E3b_IVW_ctrl": 0.5187,
+      "p_ctrl_one": 0.39986,
+      "Guest_IVW": 0.3826,
+      "Regular_IVW": 0.7465,
+      "WS_pairs_mean": 0.3527,
+      "WS_pairs_pos": "1/7",
+      "desc": "[NEG-CTRL] env_corr(G1_art,G3_pose,B4>5Hz)",
+      "pred_dir": "-"
+    }
+  }
+}
